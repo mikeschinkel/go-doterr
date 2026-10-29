@@ -92,3 +92,8 @@ verify = "the workflow's git log command, run locally from v0.2.0 to HEAD with t
 id = "P17"
 kind = "deliverable"
 statement = "Each examples module's fmt.Println(\"...\\n\") becomes fmt.Print(\"...\\n\\n\") with identical output, so go vet passes under Go 1.27 (needed for P9)"
+
+[[item]]
+id = "P18"
+kind = "deliverable"
+statement = "The repo carries Endless's verify harness (.endless/tasks/_harness.sh, _guard.sh, CLAUDE.md, copied from Endless) and .gitignore lists the per-checkout files endless project init ignores, so endless task verify can run here"
