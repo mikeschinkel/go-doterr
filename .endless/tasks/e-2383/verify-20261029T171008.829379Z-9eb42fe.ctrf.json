@@ -1,0 +1,2030 @@
+{
+  "reportFormat": "CTRF",
+  "specVersion": "0.2.0",
+  "results": {
+    "tool": {
+      "name": "endless"
+    },
+    "summary": {
+      "tests": 190,
+      "passed": 190,
+      "failed": 0,
+      "skipped": 0,
+      "pending": 0,
+      "other": 0,
+      "start": 1793293802702,
+      "stop": 1793293808824
+    },
+    "tests": [
+      {
+        "name": "TestNewErr_BasicCases/single_sentinel",
+        "status": "passed",
+        "duration": 0,
+        "suite": [
+          "test"
+        ],
+        "labels": {
+          "check": "test module tests"
+        }
+      },
+      {
+        "name": "TestNewErr_BasicCases/sentinel_with_metadata",
+        "status": "passed",
+        "duration": 0,
+        "suite": [
+          "test"
+        ],
+        "labels": {
+          "check": "test module tests"
+        }
+      },
+      {
+        "name": "TestNewErr_BasicCases/sentinel_with_cause",
+        "status": "passed",
+        "duration": 0,
+        "suite": [
+          "test"
+        ],
+        "labels": {
+          "check": "test module tests"
+        }
+      },
+      {
+        "name": "TestNewErr_BasicCases/sentinel_with_metadata_and_cause",
+        "status": "passed",
+        "duration": 0,
+        "suite": [
+          "test"
+        ],
+        "labels": {
+          "check": "test module tests"
+        }
+      },
+      {
+        "name": "TestNewErr_BasicCases/multiple_sentinels",
+        "status": "passed",
+        "duration": 0,
+        "suite": [
+          "test"
+        ],
+        "labels": {
+          "check": "test module tests"
+        }
+      },
+      {
+        "name": "TestNewErr_BasicCases",
+        "status": "passed",
+        "duration": 0,
+        "suite": [
+          "test"
+        ],
+        "labels": {
+          "check": "test module tests"
+        }
+      },
+      {
+        "name": "TestWithErr_Enrichment/enrich_existing_error",
+        "status": "passed",
+        "duration": 0,
+        "suite": [
+          "test"
+        ],
+        "labels": {
+          "check": "test module tests"
+        }
+      },
+      {
+        "name": "TestWithErr_Enrichment/create_new_entry",
+        "status": "passed",
+        "duration": 0,
+        "suite": [
+          "test"
+        ],
+        "labels": {
+          "check": "test module tests"
+        }
+      },
+      {
+        "name": "TestWithErr_Enrichment/with_cause",
+        "status": "passed",
+        "duration": 0,
+        "suite": [
+          "test"
+        ],
+        "labels": {
+          "check": "test module tests"
+        }
+      },
+      {
+        "name": "TestWithErr_Enrichment/enrich_with_multiple_kvs",
+        "status": "passed",
+        "duration": 0,
+        "suite": [
+          "test"
+        ],
+        "labels": {
+          "check": "test module tests"
+        }
+      },
+      {
+        "name": "TestWithErr_Enrichment",
+        "status": "passed",
+        "duration": 0,
+        "suite": [
+          "test"
+        ],
+        "labels": {
+          "check": "test module tests"
+        }
+      },
+      {
+        "name": "TestCombineErrs_Various/empty_slice",
+        "status": "passed",
+        "duration": 0,
+        "suite": [
+          "test"
+        ],
+        "labels": {
+          "check": "test module tests"
+        }
+      },
+      {
+        "name": "TestCombineErrs_Various/all_nil",
+        "status": "passed",
+        "duration": 0,
+        "suite": [
+          "test"
+        ],
+        "labels": {
+          "check": "test module tests"
+        }
+      },
+      {
+        "name": "TestCombineErrs_Various/single_error",
+        "status": "passed",
+        "duration": 0,
+        "suite": [
+          "test"
+        ],
+        "labels": {
+          "check": "test module tests"
+        }
+      },
+      {
+        "name": "TestCombineErrs_Various/multiple_errors",
+        "status": "passed",
+        "duration": 0,
+        "suite": [
+          "test"
+        ],
+        "labels": {
+          "check": "test module tests"
+        }
+      },
+      {
+        "name": "TestCombineErrs_Various/mixed_with_nils",
+        "status": "passed",
+        "duration": 0,
+        "suite": [
+          "test"
+        ],
+        "labels": {
+          "check": "test module tests"
+        }
+      },
+      {
+        "name": "TestCombineErrs_Various/doterr_entries",
+        "status": "passed",
+        "duration": 0,
+        "suite": [
+          "test"
+        ],
+        "labels": {
+          "check": "test module tests"
+        }
+      },
+      {
+        "name": "TestCombineErrs_Various",
+        "status": "passed",
+        "duration": 0,
+        "suite": [
+          "test"
+        ],
+        "labels": {
+          "check": "test module tests"
+        }
+      },
+      {
+        "name": "TestErrMeta_Extraction/simple_entry",
+        "status": "passed",
+        "duration": 0,
+        "suite": [
+          "test"
+        ],
+        "labels": {
+          "check": "test module tests"
+        }
+      },
+      {
+        "name": "TestErrMeta_Extraction/joined_error_with_entry_first",
+        "status": "passed",
+        "duration": 0,
+        "suite": [
+          "test"
+        ],
+        "labels": {
+          "check": "test module tests"
+        }
+      },
+      {
+        "name": "TestErrMeta_Extraction/joined_error_with_entry_last",
+        "status": "passed",
+        "duration": 0,
+        "suite": [
+          "test"
+        ],
+        "labels": {
+          "check": "test module tests"
+        }
+      },
+      {
+        "name": "TestErrMeta_Extraction/non-doterr_error",
+        "status": "passed",
+        "duration": 0,
+        "suite": [
+          "test"
+        ],
+        "labels": {
+          "check": "test module tests"
+        }
+      },
+      {
+        "name": "TestErrMeta_Extraction/nil_error",
+        "status": "passed",
+        "duration": 0,
+        "suite": [
+          "test"
+        ],
+        "labels": {
+          "check": "test module tests"
+        }
+      },
+      {
+        "name": "TestErrMeta_Extraction",
+        "status": "passed",
+        "duration": 0,
+        "suite": [
+          "test"
+        ],
+        "labels": {
+          "check": "test module tests"
+        }
+      },
+      {
+        "name": "TestErrValue_TypeSafety",
+        "status": "passed",
+        "duration": 0,
+        "suite": [
+          "test"
+        ],
+        "labels": {
+          "check": "test module tests"
+        }
+      },
+      {
+        "name": "TestErrors_Extraction/single_sentinel",
+        "status": "passed",
+        "duration": 0,
+        "suite": [
+          "test"
+        ],
+        "labels": {
+          "check": "test module tests"
+        }
+      },
+      {
+        "name": "TestErrors_Extraction/multiple_sentinels",
+        "status": "passed",
+        "duration": 0,
+        "suite": [
+          "test"
+        ],
+        "labels": {
+          "check": "test module tests"
+        }
+      },
+      {
+        "name": "TestErrors_Extraction/with_metadata",
+        "status": "passed",
+        "duration": 0,
+        "suite": [
+          "test"
+        ],
+        "labels": {
+          "check": "test module tests"
+        }
+      },
+      {
+        "name": "TestErrors_Extraction/joined_error",
+        "status": "passed",
+        "duration": 0,
+        "suite": [
+          "test"
+        ],
+        "labels": {
+          "check": "test module tests"
+        }
+      },
+      {
+        "name": "TestErrors_Extraction/non-doterr_error",
+        "status": "passed",
+        "duration": 0,
+        "suite": [
+          "test"
+        ],
+        "labels": {
+          "check": "test module tests"
+        }
+      },
+      {
+        "name": "TestErrors_Extraction",
+        "status": "passed",
+        "duration": 0,
+        "suite": [
+          "test"
+        ],
+        "labels": {
+          "check": "test module tests"
+        }
+      },
+      {
+        "name": "TestFindErr_TypeAssertion",
+        "status": "passed",
+        "duration": 0,
+        "suite": [
+          "test"
+        ],
+        "labels": {
+          "check": "test module tests"
+        }
+      },
+      {
+        "name": "TestAppendErr/append_to_empty",
+        "status": "passed",
+        "duration": 0,
+        "suite": [
+          "test"
+        ],
+        "labels": {
+          "check": "test module tests"
+        }
+      },
+      {
+        "name": "TestAppendErr/append_to_existing",
+        "status": "passed",
+        "duration": 0,
+        "suite": [
+          "test"
+        ],
+        "labels": {
+          "check": "test module tests"
+        }
+      },
+      {
+        "name": "TestAppendErr/append_nil",
+        "status": "passed",
+        "duration": 0,
+        "suite": [
+          "test"
+        ],
+        "labels": {
+          "check": "test module tests"
+        }
+      },
+      {
+        "name": "TestAppendErr",
+        "status": "passed",
+        "duration": 0,
+        "suite": [
+          "test"
+        ],
+        "labels": {
+          "check": "test module tests"
+        }
+      },
+      {
+        "name": "TestWith_NoBase_WithCause",
+        "status": "passed",
+        "duration": 0,
+        "suite": [
+          "test"
+        ],
+        "labels": {
+          "check": "test module tests"
+        }
+      },
+      {
+        "name": "TestWith_BaseOnly_MiddleEmpty",
+        "status": "passed",
+        "duration": 0,
+        "suite": [
+          "test"
+        ],
+        "labels": {
+          "check": "test module tests"
+        }
+      },
+      {
+        "name": "TestWith_BaseAndCause_Middle",
+        "status": "passed",
+        "duration": 0,
+        "suite": [
+          "test"
+        ],
+        "labels": {
+          "check": "test module tests"
+        }
+      },
+      {
+        "name": "TestWith_NoBase_NoCause_NodeOnly",
+        "status": "passed",
+        "duration": 0,
+        "suite": [
+          "test"
+        ],
+        "labels": {
+          "check": "test module tests"
+        }
+      },
+      {
+        "name": "TestFind_FindsTypedError",
+        "status": "passed",
+        "duration": 0,
+        "suite": [
+          "test"
+        ],
+        "labels": {
+          "check": "test module tests"
+        }
+      },
+      {
+        "name": "TestFind_NoneFound",
+        "status": "passed",
+        "duration": 0,
+        "suite": [
+          "test"
+        ],
+        "labels": {
+          "check": "test module tests"
+        }
+      },
+      {
+        "name": "TestNewErr_Valid_OneSentinelOneKV",
+        "status": "passed",
+        "duration": 0,
+        "suite": [
+          "test"
+        ],
+        "labels": {
+          "check": "test module tests"
+        }
+      },
+      {
+        "name": "TestNewErr_Valid_TwoSentinelsMultipleKVs",
+        "status": "passed",
+        "duration": 0,
+        "suite": [
+          "test"
+        ],
+        "labels": {
+          "check": "test module tests"
+        }
+      },
+      {
+        "name": "TestNewErr_Valid_JustSentinels",
+        "status": "passed",
+        "duration": 0,
+        "suite": [
+          "test"
+        ],
+        "labels": {
+          "check": "test module tests"
+        }
+      },
+      {
+        "name": "TestNewErr_Invalid_NoSentinel",
+        "status": "passed",
+        "duration": 0,
+        "suite": [
+          "test"
+        ],
+        "labels": {
+          "check": "test module tests"
+        }
+      },
+      {
+        "name": "TestNewErr_Invalid_TrailingKeyWithoutValue",
+        "status": "passed",
+        "duration": 0,
+        "suite": [
+          "test"
+        ],
+        "labels": {
+          "check": "test module tests"
+        }
+      },
+      {
+        "name": "TestNewErr_Valid_ErrorAfterKVPairs_IsTrailingCause",
+        "status": "passed",
+        "duration": 0,
+        "suite": [
+          "test"
+        ],
+        "labels": {
+          "check": "test module tests"
+        }
+      },
+      {
+        "name": "TestNewErr_Invalid_NonStringNonErrorValue",
+        "status": "passed",
+        "duration": 0,
+        "suite": [
+          "test"
+        ],
+        "labels": {
+          "check": "test module tests"
+        }
+      },
+      {
+        "name": "TestNewErr_Invalid_EmptyParts",
+        "status": "passed",
+        "duration": 0,
+        "suite": [
+          "test"
+        ],
+        "labels": {
+          "check": "test module tests"
+        }
+      },
+      {
+        "name": "TestNewErr_Valid_WithTrailingCause",
+        "status": "passed",
+        "duration": 0,
+        "suite": [
+          "test"
+        ],
+        "labels": {
+          "check": "test module tests"
+        }
+      },
+      {
+        "name": "TestNewErr_Valid_ErrorAsValue",
+        "status": "passed",
+        "duration": 0,
+        "suite": [
+          "test"
+        ],
+        "labels": {
+          "check": "test module tests"
+        }
+      },
+      {
+        "name": "TestNewErr_Valid_MultipleSentinelsWithTrailingCause",
+        "status": "passed",
+        "duration": 0,
+        "suite": [
+          "test"
+        ],
+        "labels": {
+          "check": "test module tests"
+        }
+      },
+      {
+        "name": "TestNewErr_Valid_OnlySentinels_NoTrailingCause",
+        "status": "passed",
+        "duration": 0,
+        "suite": [
+          "test"
+        ],
+        "labels": {
+          "check": "test module tests"
+        }
+      },
+      {
+        "name": "TestNewErr_Valid_TrailingCauseWithNoMetadata",
+        "status": "passed",
+        "duration": 0,
+        "suite": [
+          "test"
+        ],
+        "labels": {
+          "check": "test module tests"
+        }
+      },
+      {
+        "name": "TestValidationErrors_UseSentinels/empty_args",
+        "status": "passed",
+        "duration": 0,
+        "suite": [
+          "test"
+        ],
+        "labels": {
+          "check": "test module tests"
+        }
+      },
+      {
+        "name": "TestValidationErrors_UseSentinels/no_sentinel",
+        "status": "passed",
+        "duration": 0,
+        "suite": [
+          "test"
+        ],
+        "labels": {
+          "check": "test module tests"
+        }
+      },
+      {
+        "name": "TestValidationErrors_UseSentinels",
+        "status": "passed",
+        "duration": 0,
+        "suite": [
+          "test"
+        ],
+        "labels": {
+          "check": "test module tests"
+        }
+      },
+      {
+        "name": "TestWithErr_DetectsCrossPackageErrors_BaseError",
+        "status": "passed",
+        "duration": 0,
+        "suite": [
+          "test"
+        ],
+        "labels": {
+          "check": "test module tests"
+        }
+      },
+      {
+        "name": "TestWithErr_DetectsCrossPackageErrors_CauseError",
+        "status": "passed",
+        "duration": 0,
+        "suite": [
+          "test"
+        ],
+        "labels": {
+          "check": "test module tests"
+        }
+      },
+      {
+        "name": "TestNewErr_PreservesSentinelForErrorsIs",
+        "status": "passed",
+        "duration": 0,
+        "suite": [
+          "test"
+        ],
+        "labels": {
+          "check": "test module tests"
+        }
+      },
+      {
+        "name": "TestFuzzCorpus/testdata/fuzz/FuzzNewErr",
+        "status": "passed",
+        "duration": 0,
+        "suite": [
+          "test"
+        ],
+        "labels": {
+          "check": "test module tests"
+        }
+      },
+      {
+        "name": "TestFuzzCorpus/testdata/fuzz/FuzzWithErr",
+        "status": "passed",
+        "duration": 0,
+        "suite": [
+          "test"
+        ],
+        "labels": {
+          "check": "test module tests"
+        }
+      },
+      {
+        "name": "TestFuzzCorpus/testdata/fuzz/FuzzCombineErrs",
+        "status": "passed",
+        "duration": 0,
+        "suite": [
+          "test"
+        ],
+        "labels": {
+          "check": "test module tests"
+        }
+      },
+      {
+        "name": "TestFuzzCorpus/testdata/fuzz/FuzzErrMeta",
+        "status": "passed",
+        "duration": 0,
+        "suite": [
+          "test"
+        ],
+        "labels": {
+          "check": "test module tests"
+        }
+      },
+      {
+        "name": "TestFuzzCorpus/testdata/fuzz/FuzzErrValue",
+        "status": "passed",
+        "duration": 0,
+        "suite": [
+          "test"
+        ],
+        "labels": {
+          "check": "test module tests"
+        }
+      },
+      {
+        "name": "TestFuzzCorpus",
+        "status": "passed",
+        "duration": 0,
+        "suite": [
+          "test"
+        ],
+        "labels": {
+          "check": "test module tests"
+        }
+      },
+      {
+        "name": "TestTypedKVConstructors/StringKV",
+        "status": "passed",
+        "duration": 0,
+        "suite": [
+          "test"
+        ],
+        "labels": {
+          "check": "test module tests"
+        }
+      },
+      {
+        "name": "TestTypedKVConstructors/IntKV",
+        "status": "passed",
+        "duration": 0,
+        "suite": [
+          "test"
+        ],
+        "labels": {
+          "check": "test module tests"
+        }
+      },
+      {
+        "name": "TestTypedKVConstructors/Int64KV",
+        "status": "passed",
+        "duration": 0,
+        "suite": [
+          "test"
+        ],
+        "labels": {
+          "check": "test module tests"
+        }
+      },
+      {
+        "name": "TestTypedKVConstructors/BoolKV",
+        "status": "passed",
+        "duration": 0,
+        "suite": [
+          "test"
+        ],
+        "labels": {
+          "check": "test module tests"
+        }
+      },
+      {
+        "name": "TestTypedKVConstructors/Float64KV",
+        "status": "passed",
+        "duration": 0,
+        "suite": [
+          "test"
+        ],
+        "labels": {
+          "check": "test module tests"
+        }
+      },
+      {
+        "name": "TestTypedKVConstructors/AnyKV",
+        "status": "passed",
+        "duration": 0,
+        "suite": [
+          "test"
+        ],
+        "labels": {
+          "check": "test module tests"
+        }
+      },
+      {
+        "name": "TestTypedKVConstructors/ErrorKV",
+        "status": "passed",
+        "duration": 0,
+        "suite": [
+          "test"
+        ],
+        "labels": {
+          "check": "test module tests"
+        }
+      },
+      {
+        "name": "TestTypedKVConstructors",
+        "status": "passed",
+        "duration": 0,
+        "suite": [
+          "test"
+        ],
+        "labels": {
+          "check": "test module tests"
+        }
+      },
+      {
+        "name": "TestTypedKVInNewErr",
+        "status": "passed",
+        "duration": 0,
+        "suite": [
+          "test"
+        ],
+        "labels": {
+          "check": "test module tests"
+        }
+      },
+      {
+        "name": "TestAppendKVWithKVValues",
+        "status": "passed",
+        "duration": 0,
+        "suite": [
+          "test"
+        ],
+        "labels": {
+          "check": "test module tests"
+        }
+      },
+      {
+        "name": "TestAppendKVWithStringPairs",
+        "status": "passed",
+        "duration": 0,
+        "suite": [
+          "test"
+        ],
+        "labels": {
+          "check": "test module tests"
+        }
+      },
+      {
+        "name": "TestAppendKVWithMixedInputs",
+        "status": "passed",
+        "duration": 0,
+        "suite": [
+          "test"
+        ],
+        "labels": {
+          "check": "test module tests"
+        }
+      },
+      {
+        "name": "TestAppendKVPanicOnTrailingKey",
+        "status": "passed",
+        "duration": 0,
+        "suite": [
+          "test"
+        ],
+        "labels": {
+          "check": "test module tests"
+        }
+      },
+      {
+        "name": "TestAppendKVPanicOnInvalidType",
+        "status": "passed",
+        "duration": 0,
+        "suite": [
+          "test"
+        ],
+        "labels": {
+          "check": "test module tests"
+        }
+      },
+      {
+        "name": "TestLazyEvaluationTiming",
+        "status": "passed",
+        "duration": 0,
+        "suite": [
+          "test"
+        ],
+        "labels": {
+          "check": "test module tests"
+        }
+      },
+      {
+        "name": "TestSliceKVInNewErr",
+        "status": "passed",
+        "duration": 0,
+        "suite": [
+          "test"
+        ],
+        "labels": {
+          "check": "test module tests"
+        }
+      },
+      {
+        "name": "TestSliceKVInWithErr",
+        "status": "passed",
+        "duration": 0,
+        "suite": [
+          "test"
+        ],
+        "labels": {
+          "check": "test module tests"
+        }
+      },
+      {
+        "name": "TestDirectFuncKVInNewErr",
+        "status": "passed",
+        "duration": 0,
+        "suite": [
+          "test"
+        ],
+        "labels": {
+          "check": "test module tests"
+        }
+      },
+      {
+        "name": "TestMixedOldAndNewStyles",
+        "status": "passed",
+        "duration": 0,
+        "suite": [
+          "test"
+        ],
+        "labels": {
+          "check": "test module tests"
+        }
+      },
+      {
+        "name": "TestParityCheckingWithSliceKV",
+        "status": "passed",
+        "duration": 0,
+        "suite": [
+          "test"
+        ],
+        "labels": {
+          "check": "test module tests"
+        }
+      },
+      {
+        "name": "TestParityCheckingWithFuncKV",
+        "status": "passed",
+        "duration": 0,
+        "suite": [
+          "test"
+        ],
+        "labels": {
+          "check": "test module tests"
+        }
+      },
+      {
+        "name": "TestRealWorldAccumulateMetadata",
+        "status": "passed",
+        "duration": 0,
+        "suite": [
+          "test"
+        ],
+        "labels": {
+          "check": "test module tests"
+        }
+      },
+      {
+        "name": "TestMsgErr_String",
+        "status": "passed",
+        "duration": 0,
+        "suite": [
+          "test"
+        ],
+        "labels": {
+          "check": "test module tests"
+        }
+      },
+      {
+        "name": "TestMsgErr_WrapError",
+        "status": "passed",
+        "duration": 0,
+        "suite": [
+          "test"
+        ],
+        "labels": {
+          "check": "test module tests"
+        }
+      },
+      {
+        "name": "TestMsgErr_InvalidType",
+        "status": "passed",
+        "duration": 0,
+        "suite": [
+          "test"
+        ],
+        "labels": {
+          "check": "test module tests"
+        }
+      },
+      {
+        "name": "TestMsgErr_ErrorChainPreservation",
+        "status": "passed",
+        "duration": 0,
+        "suite": [
+          "test"
+        ],
+        "labels": {
+          "check": "test module tests"
+        }
+      },
+      {
+        "name": "TestNewErr_WithMsgErr",
+        "status": "passed",
+        "duration": 0,
+        "suite": [
+          "test"
+        ],
+        "labels": {
+          "check": "test module tests"
+        }
+      },
+      {
+        "name": "TestWithErr_WithMsgErr",
+        "status": "passed",
+        "duration": 0,
+        "suite": [
+          "test"
+        ],
+        "labels": {
+          "check": "test module tests"
+        }
+      },
+      {
+        "name": "TestMsgErr_MixedWithSentinels",
+        "status": "passed",
+        "duration": 0,
+        "suite": [
+          "test"
+        ],
+        "labels": {
+          "check": "test module tests"
+        }
+      },
+      {
+        "name": "TestMsgErr_TypeDetection",
+        "status": "passed",
+        "duration": 0,
+        "suite": [
+          "test"
+        ],
+        "labels": {
+          "check": "test module tests"
+        }
+      },
+      {
+        "name": "TestMsgErr_WithMetadata",
+        "status": "passed",
+        "duration": 0,
+        "suite": [
+          "test"
+        ],
+        "labels": {
+          "check": "test module tests"
+        }
+      },
+      {
+        "name": "TestMsgErr_AsTrailingCause",
+        "status": "passed",
+        "duration": 0,
+        "suite": [
+          "test"
+        ],
+        "labels": {
+          "check": "test module tests"
+        }
+      },
+      {
+        "name": "TestMsgErr_RealWorldPattern",
+        "status": "passed",
+        "duration": 0,
+        "suite": [
+          "test"
+        ],
+        "labels": {
+          "check": "test module tests"
+        }
+      },
+      {
+        "name": "TestWithErr_StoresCauseInEntryErrors",
+        "status": "passed",
+        "duration": 0,
+        "suite": [
+          "test"
+        ],
+        "labels": {
+          "check": "test module tests"
+        }
+      },
+      {
+        "name": "TestWithErr_ChainedCauses",
+        "status": "passed",
+        "duration": 0,
+        "suite": [
+          "test"
+        ],
+        "labels": {
+          "check": "test module tests"
+        }
+      },
+      {
+        "name": "TestWithErr_FormattingControl",
+        "status": "passed",
+        "duration": 0,
+        "suite": [
+          "test"
+        ],
+        "labels": {
+          "check": "test module tests"
+        }
+      },
+      {
+        "name": "TestNewErr_StoresCauseInEntryErrors",
+        "status": "passed",
+        "duration": 0,
+        "suite": [
+          "test"
+        ],
+        "labels": {
+          "check": "test module tests"
+        }
+      },
+      {
+        "name": "TestWithErr_MetadataOnly",
+        "status": "passed",
+        "duration": 0,
+        "suite": [
+          "test"
+        ],
+        "labels": {
+          "check": "test module tests"
+        }
+      },
+      {
+        "name": "TestWithErr_DuplicateKeyValueDetection",
+        "status": "passed",
+        "duration": 0,
+        "suite": [
+          "test"
+        ],
+        "labels": {
+          "check": "test module tests"
+        }
+      },
+      {
+        "name": "FuzzNewErr/seed#0",
+        "status": "passed",
+        "duration": 0,
+        "suite": [
+          "test"
+        ],
+        "labels": {
+          "check": "test module tests"
+        }
+      },
+      {
+        "name": "FuzzNewErr/seed#1",
+        "status": "passed",
+        "duration": 0,
+        "suite": [
+          "test"
+        ],
+        "labels": {
+          "check": "test module tests"
+        }
+      },
+      {
+        "name": "FuzzNewErr/seed#2",
+        "status": "passed",
+        "duration": 0,
+        "suite": [
+          "test"
+        ],
+        "labels": {
+          "check": "test module tests"
+        }
+      },
+      {
+        "name": "FuzzNewErr/seed#3",
+        "status": "passed",
+        "duration": 0,
+        "suite": [
+          "test"
+        ],
+        "labels": {
+          "check": "test module tests"
+        }
+      },
+      {
+        "name": "FuzzNewErr/seed#4",
+        "status": "passed",
+        "duration": 0,
+        "suite": [
+          "test"
+        ],
+        "labels": {
+          "check": "test module tests"
+        }
+      },
+      {
+        "name": "FuzzNewErr/seed#5",
+        "status": "passed",
+        "duration": 0,
+        "suite": [
+          "test"
+        ],
+        "labels": {
+          "check": "test module tests"
+        }
+      },
+      {
+        "name": "FuzzNewErr/seed#6",
+        "status": "passed",
+        "duration": 0,
+        "suite": [
+          "test"
+        ],
+        "labels": {
+          "check": "test module tests"
+        }
+      },
+      {
+        "name": "FuzzNewErr/seed#7",
+        "status": "passed",
+        "duration": 0,
+        "suite": [
+          "test"
+        ],
+        "labels": {
+          "check": "test module tests"
+        }
+      },
+      {
+        "name": "FuzzNewErr/seed#8",
+        "status": "passed",
+        "duration": 0,
+        "suite": [
+          "test"
+        ],
+        "labels": {
+          "check": "test module tests"
+        }
+      },
+      {
+        "name": "FuzzNewErr/seed#9",
+        "status": "passed",
+        "duration": 0,
+        "suite": [
+          "test"
+        ],
+        "labels": {
+          "check": "test module tests"
+        }
+      },
+      {
+        "name": "FuzzNewErr/seed#10",
+        "status": "passed",
+        "duration": 0,
+        "suite": [
+          "test"
+        ],
+        "labels": {
+          "check": "test module tests"
+        }
+      },
+      {
+        "name": "FuzzNewErr/seed#11",
+        "status": "passed",
+        "duration": 0,
+        "suite": [
+          "test"
+        ],
+        "labels": {
+          "check": "test module tests"
+        }
+      },
+      {
+        "name": "FuzzNewErr/seed#12",
+        "status": "passed",
+        "duration": 0,
+        "suite": [
+          "test"
+        ],
+        "labels": {
+          "check": "test module tests"
+        }
+      },
+      {
+        "name": "FuzzNewErr/seed#13",
+        "status": "passed",
+        "duration": 0,
+        "suite": [
+          "test"
+        ],
+        "labels": {
+          "check": "test module tests"
+        }
+      },
+      {
+        "name": "FuzzNewErr/seed#14",
+        "status": "passed",
+        "duration": 0,
+        "suite": [
+          "test"
+        ],
+        "labels": {
+          "check": "test module tests"
+        }
+      },
+      {
+        "name": "FuzzNewErr/seed#15",
+        "status": "passed",
+        "duration": 0,
+        "suite": [
+          "test"
+        ],
+        "labels": {
+          "check": "test module tests"
+        }
+      },
+      {
+        "name": "FuzzNewErr/seed#16",
+        "status": "passed",
+        "duration": 0,
+        "suite": [
+          "test"
+        ],
+        "labels": {
+          "check": "test module tests"
+        }
+      },
+      {
+        "name": "FuzzNewErr/seed#17",
+        "status": "passed",
+        "duration": 0,
+        "suite": [
+          "test"
+        ],
+        "labels": {
+          "check": "test module tests"
+        }
+      },
+      {
+        "name": "FuzzNewErr/seed#18",
+        "status": "passed",
+        "duration": 0,
+        "suite": [
+          "test"
+        ],
+        "labels": {
+          "check": "test module tests"
+        }
+      },
+      {
+        "name": "FuzzNewErr/seed#19",
+        "status": "passed",
+        "duration": 0,
+        "suite": [
+          "test"
+        ],
+        "labels": {
+          "check": "test module tests"
+        }
+      },
+      {
+        "name": "FuzzNewErr/seed#20",
+        "status": "passed",
+        "duration": 0,
+        "suite": [
+          "test"
+        ],
+        "labels": {
+          "check": "test module tests"
+        }
+      },
+      {
+        "name": "FuzzNewErr/11d8fb742f5c5baa",
+        "status": "passed",
+        "duration": 0,
+        "suite": [
+          "test"
+        ],
+        "labels": {
+          "check": "test module tests"
+        }
+      },
+      {
+        "name": "FuzzNewErr/8ce91c8b069257be",
+        "status": "passed",
+        "duration": 0,
+        "suite": [
+          "test"
+        ],
+        "labels": {
+          "check": "test module tests"
+        }
+      },
+      {
+        "name": "FuzzNewErr",
+        "status": "passed",
+        "duration": 0,
+        "suite": [
+          "test"
+        ],
+        "labels": {
+          "check": "test module tests"
+        }
+      },
+      {
+        "name": "FuzzWithErr/seed#0",
+        "status": "passed",
+        "duration": 0,
+        "suite": [
+          "test"
+        ],
+        "labels": {
+          "check": "test module tests"
+        }
+      },
+      {
+        "name": "FuzzWithErr/seed#1",
+        "status": "passed",
+        "duration": 0,
+        "suite": [
+          "test"
+        ],
+        "labels": {
+          "check": "test module tests"
+        }
+      },
+      {
+        "name": "FuzzWithErr/seed#2",
+        "status": "passed",
+        "duration": 0,
+        "suite": [
+          "test"
+        ],
+        "labels": {
+          "check": "test module tests"
+        }
+      },
+      {
+        "name": "FuzzWithErr/seed#3",
+        "status": "passed",
+        "duration": 0,
+        "suite": [
+          "test"
+        ],
+        "labels": {
+          "check": "test module tests"
+        }
+      },
+      {
+        "name": "FuzzWithErr/seed#4",
+        "status": "passed",
+        "duration": 0,
+        "suite": [
+          "test"
+        ],
+        "labels": {
+          "check": "test module tests"
+        }
+      },
+      {
+        "name": "FuzzWithErr/seed#5",
+        "status": "passed",
+        "duration": 0,
+        "suite": [
+          "test"
+        ],
+        "labels": {
+          "check": "test module tests"
+        }
+      },
+      {
+        "name": "FuzzWithErr/seed#6",
+        "status": "passed",
+        "duration": 0,
+        "suite": [
+          "test"
+        ],
+        "labels": {
+          "check": "test module tests"
+        }
+      },
+      {
+        "name": "FuzzWithErr/seed#7",
+        "status": "passed",
+        "duration": 0,
+        "suite": [
+          "test"
+        ],
+        "labels": {
+          "check": "test module tests"
+        }
+      },
+      {
+        "name": "FuzzWithErr/seed#8",
+        "status": "passed",
+        "duration": 0,
+        "suite": [
+          "test"
+        ],
+        "labels": {
+          "check": "test module tests"
+        }
+      },
+      {
+        "name": "FuzzWithErr/ec1df3eb89594793",
+        "status": "passed",
+        "duration": 0,
+        "suite": [
+          "test"
+        ],
+        "labels": {
+          "check": "test module tests"
+        }
+      },
+      {
+        "name": "FuzzWithErr",
+        "status": "passed",
+        "duration": 0,
+        "suite": [
+          "test"
+        ],
+        "labels": {
+          "check": "test module tests"
+        }
+      },
+      {
+        "name": "FuzzCombineErrs/seed#0",
+        "status": "passed",
+        "duration": 0,
+        "suite": [
+          "test"
+        ],
+        "labels": {
+          "check": "test module tests"
+        }
+      },
+      {
+        "name": "FuzzCombineErrs/seed#1",
+        "status": "passed",
+        "duration": 0,
+        "suite": [
+          "test"
+        ],
+        "labels": {
+          "check": "test module tests"
+        }
+      },
+      {
+        "name": "FuzzCombineErrs/seed#2",
+        "status": "passed",
+        "duration": 0,
+        "suite": [
+          "test"
+        ],
+        "labels": {
+          "check": "test module tests"
+        }
+      },
+      {
+        "name": "FuzzCombineErrs/seed#3",
+        "status": "passed",
+        "duration": 0,
+        "suite": [
+          "test"
+        ],
+        "labels": {
+          "check": "test module tests"
+        }
+      },
+      {
+        "name": "FuzzCombineErrs/seed#4",
+        "status": "passed",
+        "duration": 0,
+        "suite": [
+          "test"
+        ],
+        "labels": {
+          "check": "test module tests"
+        }
+      },
+      {
+        "name": "FuzzCombineErrs/seed#5",
+        "status": "passed",
+        "duration": 0,
+        "suite": [
+          "test"
+        ],
+        "labels": {
+          "check": "test module tests"
+        }
+      },
+      {
+        "name": "FuzzCombineErrs/207d3ac7b9d7595d",
+        "status": "passed",
+        "duration": 0,
+        "suite": [
+          "test"
+        ],
+        "labels": {
+          "check": "test module tests"
+        }
+      },
+      {
+        "name": "FuzzCombineErrs/9ddde44542c020f3",
+        "status": "passed",
+        "duration": 0,
+        "suite": [
+          "test"
+        ],
+        "labels": {
+          "check": "test module tests"
+        }
+      },
+      {
+        "name": "FuzzCombineErrs",
+        "status": "passed",
+        "duration": 0,
+        "suite": [
+          "test"
+        ],
+        "labels": {
+          "check": "test module tests"
+        }
+      },
+      {
+        "name": "FuzzErrMeta/seed#0",
+        "status": "passed",
+        "duration": 0,
+        "suite": [
+          "test"
+        ],
+        "labels": {
+          "check": "test module tests"
+        }
+      },
+      {
+        "name": "FuzzErrMeta/seed#1",
+        "status": "passed",
+        "duration": 0,
+        "suite": [
+          "test"
+        ],
+        "labels": {
+          "check": "test module tests"
+        }
+      },
+      {
+        "name": "FuzzErrMeta/seed#2",
+        "status": "passed",
+        "duration": 0,
+        "suite": [
+          "test"
+        ],
+        "labels": {
+          "check": "test module tests"
+        }
+      },
+      {
+        "name": "FuzzErrMeta/seed#3",
+        "status": "passed",
+        "duration": 0,
+        "suite": [
+          "test"
+        ],
+        "labels": {
+          "check": "test module tests"
+        }
+      },
+      {
+        "name": "FuzzErrMeta/c03398bab6c98307",
+        "status": "passed",
+        "duration": 0,
+        "suite": [
+          "test"
+        ],
+        "labels": {
+          "check": "test module tests"
+        }
+      },
+      {
+        "name": "FuzzErrMeta/c452d7da346ae3a3",
+        "status": "passed",
+        "duration": 0,
+        "suite": [
+          "test"
+        ],
+        "labels": {
+          "check": "test module tests"
+        }
+      },
+      {
+        "name": "FuzzErrMeta",
+        "status": "passed",
+        "duration": 0,
+        "suite": [
+          "test"
+        ],
+        "labels": {
+          "check": "test module tests"
+        }
+      },
+      {
+        "name": "FuzzErrValue/seed#0",
+        "status": "passed",
+        "duration": 0,
+        "suite": [
+          "test"
+        ],
+        "labels": {
+          "check": "test module tests"
+        }
+      },
+      {
+        "name": "FuzzErrValue/seed#1",
+        "status": "passed",
+        "duration": 0,
+        "suite": [
+          "test"
+        ],
+        "labels": {
+          "check": "test module tests"
+        }
+      },
+      {
+        "name": "FuzzErrValue/seed#2",
+        "status": "passed",
+        "duration": 0,
+        "suite": [
+          "test"
+        ],
+        "labels": {
+          "check": "test module tests"
+        }
+      },
+      {
+        "name": "FuzzErrValue/seed#3",
+        "status": "passed",
+        "duration": 0,
+        "suite": [
+          "test"
+        ],
+        "labels": {
+          "check": "test module tests"
+        }
+      },
+      {
+        "name": "FuzzErrValue/seed#4",
+        "status": "passed",
+        "duration": 0,
+        "suite": [
+          "test"
+        ],
+        "labels": {
+          "check": "test module tests"
+        }
+      },
+      {
+        "name": "FuzzErrValue",
+        "status": "passed",
+        "duration": 0,
+        "suite": [
+          "test"
+        ],
+        "labels": {
+          "check": "test module tests"
+        }
+      },
+      {
+        "name": "every module builds and vets with GOWORK=off",
+        "status": "passed",
+        "duration": 1545,
+        "labels": {
+          "check": "every module builds and vets with GOWORK=off"
+        }
+      },
+      {
+        "name": "the examples print what they printed before (P17)",
+        "status": "passed",
+        "duration": 88,
+        "labels": {
+          "check": "the examples print what they printed before (P17)"
+        }
+      },
+      {
+        "name": "wip/e-2383's commit is the WIP snapshot",
+        "status": "passed",
+        "duration": 7,
+        "labels": {
+          "check": "wip/e-2383's commit is the WIP snapshot"
+        }
+      },
+      {
+        "name": "the snapshot sits on a commit of main",
+        "status": "passed",
+        "duration": 8,
+        "labels": {
+          "check": "the snapshot sits on a commit of main"
+        }
+      },
+      {
+        "name": "the snapshot changes nothing under .endless/",
+        "status": "passed",
+        "duration": 9,
+        "labels": {
+          "check": "the snapshot changes nothing under .endless/"
+        }
+      },
+      {
+        "name": "the snapshot matches main's working tree, .endless/ aside, until main is cleared",
+        "status": "passed",
+        "duration": 64,
+        "labels": {
+          "check": "the snapshot matches main's working tree, .endless/ aside, until main is cleared"
+        }
+      },
+      {
+        "name": "test/doterr.go matches doterr.go apart from its package line",
+        "status": "passed",
+        "duration": 21,
+        "labels": {
+          "check": "test/doterr.go matches doterr.go apart from its package line"
+        }
+      },
+      {
+        "name": "cmd/sync-doterr/syncdoterr/doterr.go matches doterr.go apart from its package line",
+        "status": "passed",
+        "duration": 19,
+        "labels": {
+          "check": "cmd/sync-doterr/syncdoterr/doterr.go matches doterr.go apart from its package line"
+        }
+      },
+      {
+        "name": "entry.Error() uses fmt.Fprintf",
+        "status": "passed",
+        "duration": 7,
+        "labels": {
+          "check": "entry.Error() uses fmt.Fprintf"
+        }
+      },
+      {
+        "name": "doterr.go differs from the snapshot's base only by the one-line lint fix",
+        "status": "passed",
+        "duration": 16,
+        "labels": {
+          "check": "doterr.go differs from the snapshot's base only by the one-line lint fix"
+        }
+      },
+      {
+        "name": "cmd/sync-doterr/go.mod has no replace directive",
+        "status": "passed",
+        "duration": 9,
+        "labels": {
+          "check": "cmd/sync-doterr/go.mod has no replace directive"
+        }
+      },
+      {
+        "name": "cmd/sync-doterr requires go-cliutil v0.4.0",
+        "status": "passed",
+        "duration": 8,
+        "labels": {
+          "check": "cmd/sync-doterr requires go-cliutil v0.4.0"
+        }
+      },
+      {
+        "name": "cmd/sync-doterr requires go-dt v0.6.1",
+        "status": "passed",
+        "duration": 4,
+        "labels": {
+          "check": "cmd/sync-doterr requires go-dt v0.6.1"
+        }
+      },
+      {
+        "name": "sync.go uses go-dt's renamed sentinels",
+        "status": "passed",
+        "duration": 4,
+        "labels": {
+          "check": "sync.go uses go-dt's renamed sentinels"
+        }
+      },
+      {
+        "name": "go mod tidy leaves cmd/sync-doterr's go.mod and go.sum unchanged",
+        "status": "passed",
+        "duration": 33,
+        "labels": {
+          "check": "go mod tidy leaves cmd/sync-doterr's go.mod and go.sum unchanged"
+        }
+      },
+      {
+        "name": "go.work and Endless's per-checkout files are ignored",
+        "status": "passed",
+        "duration": 36,
+        "labels": {
+          "check": "go.work and Endless's per-checkout files are ignored"
+        }
+      },
+      {
+        "name": "the Makefile pins golangci-lint v2.15.0",
+        "status": "passed",
+        "duration": 8,
+        "labels": {
+          "check": "the Makefile pins golangci-lint v2.15.0"
+        }
+      },
+      {
+        "name": "make lint reports 0 issues",
+        "status": "passed",
+        "duration": 3944,
+        "labels": {
+          "check": "make lint reports 0 issues"
+        }
+      },
+      {
+        "name": "AGENTS.md: agents do not modify doterr.go unless the user asks",
+        "status": "passed",
+        "duration": 11,
+        "labels": {
+          "check": "AGENTS.md: agents do not modify doterr.go unless the user asks"
+        }
+      },
+      {
+        "name": "AGENTS.md: agents may suggest a change",
+        "status": "passed",
+        "duration": 11,
+        "labels": {
+          "check": "AGENTS.md: agents may suggest a change"
+        }
+      },
+      {
+        "name": "AGENTS.md: any change stays backward compatible",
+        "status": "passed",
+        "duration": 13,
+        "labels": {
+          "check": "AGENTS.md: any change stays backward compatible"
+        }
+      },
+      {
+        "name": "AGENTS.md: doterr.go is copied into other packages",
+        "status": "passed",
+        "duration": 14,
+        "labels": {
+          "check": "AGENTS.md: doterr.go is copied into other packages"
+        }
+      },
+      {
+        "name": "AGENTS.md: copies are written by sync-doterr and never edited by hand",
+        "status": "passed",
+        "duration": 12,
+        "labels": {
+          "check": "AGENTS.md: copies are written by sync-doterr and never edited by hand"
+        }
+      },
+      {
+        "name": "CLAUDE.md imports AGENTS.md with an @AGENTS.md line",
+        "status": "passed",
+        "duration": 15,
+        "labels": {
+          "check": "CLAUDE.md imports AGENTS.md with an @AGENTS.md line"
+        }
+      },
+      {
+        "name": "AGENTS.md and CLAUDE.md were added in the same commit",
+        "status": "passed",
+        "duration": 60,
+        "labels": {
+          "check": "AGENTS.md and CLAUDE.md were added in the same commit"
+        }
+      },
+      {
+        "name": "release.yml's git log takes the .endless exclude pathspec",
+        "status": "passed",
+        "duration": 6,
+        "labels": {
+          "check": "release.yml's git log takes the .endless exclude pathspec"
+        }
+      },
+      {
+        "name": "git log v0.2.0..HEAD with the pathspec lists no .endless/-only commit",
+        "status": "passed",
+        "duration": 114,
+        "labels": {
+          "check": "git log v0.2.0..HEAD with the pathspec lists no .endless/-only commit"
+        }
+      }
+    ]
+  }
+}
