@@ -58,7 +58,7 @@ func processUserRegistration(name, email string, age int) error {
 }
 
 func main() {
-	fmt.Println("=== Combined Errors Example ===\n")
+	fmt.Print("=== Combined Errors Example ===\n\n")
 
 	// Process a registration with multiple errors
 	err := processUserRegistration("", "invalid-email", 15)

@@ -14,7 +14,7 @@ var (
 )
 
 func main() {
-	fmt.Println("=== Basic Usage Example ===\n")
+	fmt.Print("=== Basic Usage Example ===\n\n")
 
 	// Example 1: Simple error with sentinel and metadata
 	err1 := NewErr(ErrValidation, "field", "email", "value", "invalid@")

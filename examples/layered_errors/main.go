@@ -58,7 +58,7 @@ func fetchUserService(userID int) (*Result, error) {
 }
 
 func main() {
-	fmt.Println("=== Layered Errors Example ===\n")
+	fmt.Print("=== Layered Errors Example ===\n\n")
 
 	// Call the service layer
 	_, err := fetchUserService(42)
