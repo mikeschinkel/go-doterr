@@ -96,4 +96,4 @@ statement = "Each examples module's fmt.Println(\"...\\n\") becomes fmt.Print(\"
 [[item]]
 id = "P18"
 kind = "deliverable"
-statement = "The repo carries Endless's verify harness (.endless/tasks/_harness.sh, _guard.sh, CLAUDE.md, copied from Endless) and .gitignore lists the per-checkout files endless project init ignores, so endless task verify can run here"
+statement = "The repo's .gitignore lists the per-checkout files endless project init ignores (.endless/worktrees/, tmp/, logs/, worktree.json, worktree.lock), so endless task verify can run here; the suite is a verify.toml manifest (ED-1640) and no harness is copied in"
