@@ -75,7 +75,7 @@ statement = "Does not create or push any tag; the first tags come from the repo'
 [[item]]
 id = "P14"
 kind = "exclusion"
-statement = "Does not raise go directives or change the CI and Release workflows; the generated-workflows task does that"
+statement = "Does not raise go directives and does not change test.yml; the generated-workflows task does that"
 
 [[item]]
 id = "P15"
