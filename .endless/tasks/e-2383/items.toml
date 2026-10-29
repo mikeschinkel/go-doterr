@@ -87,3 +87,8 @@ id = "P16"
 kind = "deliverable"
 statement = "release.yml's release notes list only commits that change something outside .endless/"
 verify = "the workflow's git log command, run locally from v0.2.0 to HEAD with the new pathspec, lists no commit that touches only .endless/"
+
+[[item]]
+id = "P17"
+kind = "deliverable"
+statement = "Each examples module's fmt.Println(\"...\\n\") becomes fmt.Print(\"...\\n\\n\") with identical output, so go vet passes under Go 1.27 (needed for P9)"
