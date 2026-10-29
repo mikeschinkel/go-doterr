@@ -1,0 +1,177 @@
+# This suite belongs to E-2383 and records what was true when E-2383
+# landed. Edit it only if you ARE E-2383.
+#
+# Every module is checked as CI sees it: against its go.mod's requires,
+# with no go.work.
+schema = 1
+task   = "E-2383"
+
+# ── Fail fast: the native tests (P2, P9). Only test/ has any; the root
+#    module and cmd/sync-doterr have no test files. ──
+
+[[check]]
+name   = "test module tests"
+runner = "gotest"
+dir    = "test"
+paths  = ["./..."]
+
+# ── Every module builds and vets with GOWORK=off (P9, P17) ──
+
+[[check]]
+name = "every module builds and vets with GOWORK=off"
+sh   = '''
+export GOWORK=off
+for d in . test cmd/sync-doterr examples/basic_usage examples/combined_errors examples/layered_errors; do
+    (cd "$d" && go build -o /dev/null ./... && go vet ./...) || { echo "FAILED: $d"; exit 1; }
+done
+'''
+
+[[check]]
+name   = "the examples print what they printed before (P17)"
+dir    = "examples/basic_usage"
+sh     = "GOWORK=off go run . 2>&1 | head -2 | tr '\\n' '|'"
+equals = "=== Basic Usage Example ===||"
+
+# ── P1: wip/e-2383 holds main's working tree as one snapshot commit ──
+
+[[check]]
+name   = "wip/e-2383's commit is the WIP snapshot"
+sh     = "git log -1 --format=%s wip/e-2383"
+equals = "WIP snapshot of main working tree"
+
+[[check]]
+name = "the snapshot sits on a commit of main"
+sh   = "git merge-base --is-ancestor wip/e-2383^ main"
+
+[[check]]
+name   = "the snapshot changes nothing under .endless/"
+sh     = "git diff --name-only wip/e-2383^ wip/e-2383 -- .endless"
+equals = ""
+
+[[check]]
+name   = "the snapshot matches main's working tree, .endless/ aside, until main is cleared"
+sh     = '''
+main="$(dirname "$(git rev-parse --path-format=absolute --git-common-dir)")"
+if [ -n "$(git -C "$main" status --porcelain -- ':(top)' ':(top,exclude).endless')" ]; then
+    git --work-tree="$main" diff --name-only wip/e-2383 -- ':(top)' ':(top,exclude).endless'
+fi
+'''
+equals = ""
+
+# ── P2, P15: the three copies of doterr.go carry the lint fix and match ──
+
+[[check]]
+name   = "test/doterr.go matches doterr.go apart from its package line"
+sh     = "grep -v '^package ' doterr.go > \"${TMPDIR:-/tmp}/e2383-a\" && grep -v '^package ' test/doterr.go | diff \"${TMPDIR:-/tmp}/e2383-a\" -"
+equals = ""
+
+[[check]]
+name   = "cmd/sync-doterr/syncdoterr/doterr.go matches doterr.go apart from its package line"
+sh     = "grep -v '^package ' doterr.go > \"${TMPDIR:-/tmp}/e2383-b\" && grep -v '^package ' cmd/sync-doterr/syncdoterr/doterr.go | diff \"${TMPDIR:-/tmp}/e2383-b\" -"
+equals = ""
+
+[[check]]
+name     = "entry.Error() uses fmt.Fprintf"
+sh       = "cat doterr.go"
+contains = '_, _ = fmt.Fprintf(&meta, " %s=%v", pair.k, pair.v)'
+
+[[check]]
+name   = "doterr.go differs from the snapshot's base only by the one-line lint fix"
+sh     = "git diff --numstat wip/e-2383^ HEAD -- doterr.go | cut -f1,2"
+equals = "1\t1"
+
+# ── P3, P4: cmd/sync-doterr requires published versions and is tidy ──
+
+[[check]]
+name         = "cmd/sync-doterr/go.mod has no replace directive"
+sh           = "cat cmd/sync-doterr/go.mod"
+not_contains = "replace"
+
+[[check]]
+name     = "cmd/sync-doterr requires go-cliutil v0.4.0"
+sh       = "cat cmd/sync-doterr/go.mod"
+contains = "github.com/mikeschinkel/go-cliutil v0.4.0"
+
+[[check]]
+name     = "cmd/sync-doterr requires go-dt v0.6.1"
+sh       = "cat cmd/sync-doterr/go.mod"
+contains = "github.com/mikeschinkel/go-dt v0.6.1"
+
+[[check]]
+name   = "sync.go uses go-dt's renamed sentinels"
+sh     = "grep -c -E 'dt\\.(ErrFileNotExist|ErrDirNotExist)\\)' cmd/sync-doterr/syncdoterr/sync.go"
+equals = "2"
+
+[[check]]
+name = "go mod tidy leaves cmd/sync-doterr's go.mod and go.sum unchanged"
+dir  = "cmd/sync-doterr"
+sh   = "GOWORK=off go mod tidy -diff"
+
+# ── P5 and the per-checkout files: ignored ──
+
+[[check]]
+name = "go.work and Endless's per-checkout files are ignored"
+sh   = "git check-ignore -q go.work && git check-ignore -q go.work.sum && git check-ignore -q .endless/worktree.json && git check-ignore -q .endless/worktree.lock"
+
+# ── P6: golangci-lint v2.15.0 reports no issues ──
+
+[[check]]
+name     = "the Makefile pins golangci-lint v2.15.0"
+sh       = "grep '^LINTER' Makefile"
+contains = "golangci-lint@v2.15.0"
+
+[[check]]
+name     = "make lint reports 0 issues"
+sh       = "GOWORK=off make lint 2>&1"
+contains = "0 issues."
+
+# ── P7, P8: agent rules ──
+
+[[check]]
+name     = "AGENTS.md: agents do not modify doterr.go unless the user asks"
+sh       = "cat AGENTS.md"
+contains = "Do not modify `doterr.go` unless the user asks you to."
+
+[[check]]
+name     = "AGENTS.md: agents may suggest a change"
+sh       = "cat AGENTS.md"
+contains = "You may suggest a"
+
+[[check]]
+name     = "AGENTS.md: any change stays backward compatible"
+sh       = "cat AGENTS.md"
+contains = "Any change must stay backward compatible."
+
+[[check]]
+name     = "AGENTS.md: doterr.go is copied into other packages"
+sh       = "cat AGENTS.md"
+contains = "it is copied into other packages"
+
+[[check]]
+name     = "AGENTS.md: copies are written by sync-doterr and never edited by hand"
+sh       = "tr '\\n' ' ' < AGENTS.md"
+contains = "They are written by `sync-doterr` (`make sync DIR=<path>`) and never edited by hand."
+
+[[check]]
+name = "CLAUDE.md imports AGENTS.md with an @AGENTS.md line"
+sh   = "grep -qx '@AGENTS.md' CLAUDE.md"
+
+[[check]]
+name = "AGENTS.md and CLAUDE.md were added in the same commit"
+sh   = 'test "$(git log --diff-filter=A --format=%H -- AGENTS.md)" = "$(git log --diff-filter=A --format=%H -- CLAUDE.md)"'
+
+# ── P16: release notes leave out .endless/-only commits ──
+
+[[check]]
+name     = "release.yml's git log takes the .endless exclude pathspec"
+sh       = "cat .github/workflows/release.yml"
+contains = "-- . ':(exclude).endless' >> $GITHUB_OUTPUT"
+
+[[check]]
+name   = "git log v0.2.0..HEAD with the pathspec lists no .endless/-only commit"
+sh     = '''
+for c in $(git log v0.2.0..HEAD --format=%H -- . ':(exclude).endless'); do
+    git show --format= --name-only "$c" | grep -qv '^\.endless/' || echo "$c"
+done
+'''
+equals = ""
