@@ -5,7 +5,7 @@
 [[item]]
 id = "P1"
 kind = "deliverable"
-statement = "A branch wip/e-2383, cut from main's HEAD, holds one commit \"WIP snapshot of main working tree\" whose tree matches main's working tree file for file, .endless/ aside"
+statement = "This task creates a branch wip/e-2383 from main's HEAD, holding one commit \"WIP snapshot of main working tree\" whose tree matches main's working tree file for file, .endless/ aside"
 verify = "a diff of the branch's tree against main's working tree, staged, unstaged and untracked included, is empty"
 
 [[item]]
