@@ -81,3 +81,9 @@ statement = "Does not raise go directives and does not change test.yml; the gene
 id = "P15"
 kind = "exclusion"
 statement = "Does not change doterr.go beyond the lint fix, and does not re-sync doterr.go into other repos"
+
+[[item]]
+id = "P16"
+kind = "deliverable"
+statement = "release.yml's release notes list only commits that change something outside .endless/"
+verify = "the workflow's git log command, run locally from v0.2.0 to HEAD with the new pathspec, lists no commit that touches only .endless/"
