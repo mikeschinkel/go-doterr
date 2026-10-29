@@ -52,7 +52,7 @@ func SyncDoterr(args *SyncArgs) (result *SyncResult, err error) {
 		goto end
 	}
 	if !sourceExists {
-		err = NewErr(ErrSource, dt.ErrFileNotExists)
+		err = NewErr(ErrSource, dt.ErrFileNotExist)
 		goto end
 	}
 
@@ -65,7 +65,7 @@ func SyncDoterr(args *SyncArgs) (result *SyncResult, err error) {
 		goto end
 	}
 	if !rootExists {
-		err = NewErr(ErrTarget, dt.ErrDirDoesNotExist)
+		err = NewErr(ErrTarget, dt.ErrDirNotExist)
 		goto end
 	}
 
