@@ -70,7 +70,7 @@ statement = "Does not write to the main checkout and does not use git stash"
 [[item]]
 id = "P13"
 kind = "exclusion"
-statement = "Does not create or push any tag; the first tags come from the repo's generated Release workflow"
+statement = "Does not create or push any tag; tagging is done through the repo's Release workflow after this task lands"
 
 [[item]]
 id = "P14"
