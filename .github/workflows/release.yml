@@ -145,7 +145,7 @@ jobs:
           # Subsequent releases - show commits since last tag
           echo "### Commits" >> $GITHUB_OUTPUT
           echo "" >> $GITHUB_OUTPUT
-          git log ${PREV_TAG}..HEAD --pretty=format:"- [**%h**](${REPO_URL}/commit/%H) - %s (%an, %ar)" >> $GITHUB_OUTPUT
+          git log ${PREV_TAG}..HEAD --pretty=format:"- [**%h**](${REPO_URL}/commit/%H) - %s (%an, %ar)" -- . ':(exclude).endless' >> $GITHUB_OUTPUT
           echo "" >> $GITHUB_OUTPUT
           echo "" >> $GITHUB_OUTPUT
           echo "**Full Changelog**: ${REPO_URL}/compare/${PREV_TAG}...${{ inputs.version }}" >> $GITHUB_OUTPUT
