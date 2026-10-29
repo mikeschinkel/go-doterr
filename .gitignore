@@ -1,3 +1,6 @@
 .DS_Store
 /bin
 /bin/**
+# Go workspace file
+go.work
+go.work.sum
