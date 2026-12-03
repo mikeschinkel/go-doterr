@@ -1,0 +1,2070 @@
+{
+  "reportFormat": "CTRF",
+  "specVersion": "0.2.0",
+  "results": {
+    "tool": {
+      "name": "endless"
+    },
+    "summary": {
+      "tests": 192,
+      "passed": 192,
+      "failed": 0,
+      "skipped": 0,
+      "pending": 0,
+      "other": 0,
+      "start": 1796276766703,
+      "stop": 1796276774924
+    },
+    "tests": [
+      {
+        "name": "go.mod is tidy without go.work",
+        "status": "passed",
+        "duration": 0,
+        "labels": {
+          "check": "go.mod is tidy without go.work"
+        }
+      },
+      {
+        "name": "go.mod is tidy without go.work (cmd/sync-doterr)",
+        "status": "passed",
+        "duration": 0,
+        "labels": {
+          "check": "go.mod is tidy without go.work (cmd/sync-doterr)"
+        }
+      },
+      {
+        "name": "go.mod is tidy without go.work (cmd/sync-doterr/test)",
+        "status": "passed",
+        "duration": 0,
+        "labels": {
+          "check": "go.mod is tidy without go.work (cmd/sync-doterr/test)"
+        }
+      },
+      {
+        "name": "go.mod is tidy without go.work (examples/basic_usage)",
+        "status": "passed",
+        "duration": 0,
+        "labels": {
+          "check": "go.mod is tidy without go.work (examples/basic_usage)"
+        }
+      },
+      {
+        "name": "go.mod is tidy without go.work (examples/combined_errors)",
+        "status": "passed",
+        "duration": 0,
+        "labels": {
+          "check": "go.mod is tidy without go.work (examples/combined_errors)"
+        }
+      },
+      {
+        "name": "go.mod is tidy without go.work (examples/layered_errors)",
+        "status": "passed",
+        "duration": 0,
+        "labels": {
+          "check": "go.mod is tidy without go.work (examples/layered_errors)"
+        }
+      },
+      {
+        "name": "go.mod is tidy without go.work (test)",
+        "status": "passed",
+        "duration": 0,
+        "labels": {
+          "check": "go.mod is tidy without go.work (test)"
+        }
+      },
+      {
+        "name": "TestSync_KeepsTargetPackageLineInNonIdentifierDir",
+        "status": "passed",
+        "duration": 0,
+        "suite": [
+          "github.com/mikeschinkel/go-doterr/cmd/sync-doterr/test"
+        ],
+        "labels": {
+          "check": "sync-doterr tests (P1–P12)"
+        }
+      },
+      {
+        "name": "TestSync_GuessesFromModulePathWhenNoPackageLine",
+        "status": "passed",
+        "duration": 0,
+        "suite": [
+          "github.com/mikeschinkel/go-doterr/cmd/sync-doterr/test"
+        ],
+        "labels": {
+          "check": "sync-doterr tests (P1–P12)"
+        }
+      },
+      {
+        "name": "TestSync_GuessSkipsMajorVersionElement",
+        "status": "passed",
+        "duration": 0,
+        "suite": [
+          "github.com/mikeschinkel/go-doterr/cmd/sync-doterr/test"
+        ],
+        "labels": {
+          "check": "sync-doterr tests (P1–P12)"
+        }
+      },
+      {
+        "name": "TestSync_SkipsUnresolvableTargetAndWritesOthers",
+        "status": "passed",
+        "duration": 0,
+        "suite": [
+          "github.com/mikeschinkel/go-doterr/cmd/sync-doterr/test"
+        ],
+        "labels": {
+          "check": "sync-doterr tests (P1–P12)"
+        }
+      },
+      {
+        "name": "TestSync_RefusesGuessThatIsNotAnIdentifier",
+        "status": "passed",
+        "duration": 0,
+        "suite": [
+          "github.com/mikeschinkel/go-doterr/cmd/sync-doterr/test"
+        ],
+        "labels": {
+          "check": "sync-doterr tests (P1–P12)"
+        }
+      },
+      {
+        "name": "TestSync_SiblingPackageOverridesTargetLine",
+        "status": "passed",
+        "duration": 0,
+        "suite": [
+          "github.com/mikeschinkel/go-doterr/cmd/sync-doterr/test"
+        ],
+        "labels": {
+          "check": "sync-doterr tests (P1–P12)"
+        }
+      },
+      {
+        "name": "TestSync_IgnoresTestPackageSibling",
+        "status": "passed",
+        "duration": 0,
+        "suite": [
+          "github.com/mikeschinkel/go-doterr/cmd/sync-doterr/test"
+        ],
+        "labels": {
+          "check": "sync-doterr tests (P1–P12)"
+        }
+      },
+      {
+        "name": "TestSync_DecliningWritesNothing",
+        "status": "passed",
+        "duration": 0,
+        "suite": [
+          "github.com/mikeschinkel/go-doterr/cmd/sync-doterr/test"
+        ],
+        "labels": {
+          "check": "sync-doterr tests (P1–P12)"
+        }
+      },
+      {
+        "name": "TestNewErr_BasicCases/single_sentinel",
+        "status": "passed",
+        "duration": 0,
+        "suite": [
+          "test"
+        ],
+        "labels": {
+          "check": "doterr tests still pass"
+        }
+      },
+      {
+        "name": "TestNewErr_BasicCases/sentinel_with_metadata",
+        "status": "passed",
+        "duration": 0,
+        "suite": [
+          "test"
+        ],
+        "labels": {
+          "check": "doterr tests still pass"
+        }
+      },
+      {
+        "name": "TestNewErr_BasicCases/sentinel_with_cause",
+        "status": "passed",
+        "duration": 0,
+        "suite": [
+          "test"
+        ],
+        "labels": {
+          "check": "doterr tests still pass"
+        }
+      },
+      {
+        "name": "TestNewErr_BasicCases/sentinel_with_metadata_and_cause",
+        "status": "passed",
+        "duration": 0,
+        "suite": [
+          "test"
+        ],
+        "labels": {
+          "check": "doterr tests still pass"
+        }
+      },
+      {
+        "name": "TestNewErr_BasicCases/multiple_sentinels",
+        "status": "passed",
+        "duration": 0,
+        "suite": [
+          "test"
+        ],
+        "labels": {
+          "check": "doterr tests still pass"
+        }
+      },
+      {
+        "name": "TestNewErr_BasicCases",
+        "status": "passed",
+        "duration": 0,
+        "suite": [
+          "test"
+        ],
+        "labels": {
+          "check": "doterr tests still pass"
+        }
+      },
+      {
+        "name": "TestWithErr_Enrichment/enrich_existing_error",
+        "status": "passed",
+        "duration": 0,
+        "suite": [
+          "test"
+        ],
+        "labels": {
+          "check": "doterr tests still pass"
+        }
+      },
+      {
+        "name": "TestWithErr_Enrichment/create_new_entry",
+        "status": "passed",
+        "duration": 0,
+        "suite": [
+          "test"
+        ],
+        "labels": {
+          "check": "doterr tests still pass"
+        }
+      },
+      {
+        "name": "TestWithErr_Enrichment/with_cause",
+        "status": "passed",
+        "duration": 0,
+        "suite": [
+          "test"
+        ],
+        "labels": {
+          "check": "doterr tests still pass"
+        }
+      },
+      {
+        "name": "TestWithErr_Enrichment/enrich_with_multiple_kvs",
+        "status": "passed",
+        "duration": 0,
+        "suite": [
+          "test"
+        ],
+        "labels": {
+          "check": "doterr tests still pass"
+        }
+      },
+      {
+        "name": "TestWithErr_Enrichment",
+        "status": "passed",
+        "duration": 0,
+        "suite": [
+          "test"
+        ],
+        "labels": {
+          "check": "doterr tests still pass"
+        }
+      },
+      {
+        "name": "TestCombineErrs_Various/empty_slice",
+        "status": "passed",
+        "duration": 0,
+        "suite": [
+          "test"
+        ],
+        "labels": {
+          "check": "doterr tests still pass"
+        }
+      },
+      {
+        "name": "TestCombineErrs_Various/all_nil",
+        "status": "passed",
+        "duration": 0,
+        "suite": [
+          "test"
+        ],
+        "labels": {
+          "check": "doterr tests still pass"
+        }
+      },
+      {
+        "name": "TestCombineErrs_Various/single_error",
+        "status": "passed",
+        "duration": 0,
+        "suite": [
+          "test"
+        ],
+        "labels": {
+          "check": "doterr tests still pass"
+        }
+      },
+      {
+        "name": "TestCombineErrs_Various/multiple_errors",
+        "status": "passed",
+        "duration": 0,
+        "suite": [
+          "test"
+        ],
+        "labels": {
+          "check": "doterr tests still pass"
+        }
+      },
+      {
+        "name": "TestCombineErrs_Various/mixed_with_nils",
+        "status": "passed",
+        "duration": 0,
+        "suite": [
+          "test"
+        ],
+        "labels": {
+          "check": "doterr tests still pass"
+        }
+      },
+      {
+        "name": "TestCombineErrs_Various/doterr_entries",
+        "status": "passed",
+        "duration": 0,
+        "suite": [
+          "test"
+        ],
+        "labels": {
+          "check": "doterr tests still pass"
+        }
+      },
+      {
+        "name": "TestCombineErrs_Various",
+        "status": "passed",
+        "duration": 0,
+        "suite": [
+          "test"
+        ],
+        "labels": {
+          "check": "doterr tests still pass"
+        }
+      },
+      {
+        "name": "TestErrMeta_Extraction/simple_entry",
+        "status": "passed",
+        "duration": 0,
+        "suite": [
+          "test"
+        ],
+        "labels": {
+          "check": "doterr tests still pass"
+        }
+      },
+      {
+        "name": "TestErrMeta_Extraction/joined_error_with_entry_first",
+        "status": "passed",
+        "duration": 0,
+        "suite": [
+          "test"
+        ],
+        "labels": {
+          "check": "doterr tests still pass"
+        }
+      },
+      {
+        "name": "TestErrMeta_Extraction/joined_error_with_entry_last",
+        "status": "passed",
+        "duration": 0,
+        "suite": [
+          "test"
+        ],
+        "labels": {
+          "check": "doterr tests still pass"
+        }
+      },
+      {
+        "name": "TestErrMeta_Extraction/non-doterr_error",
+        "status": "passed",
+        "duration": 0,
+        "suite": [
+          "test"
+        ],
+        "labels": {
+          "check": "doterr tests still pass"
+        }
+      },
+      {
+        "name": "TestErrMeta_Extraction/nil_error",
+        "status": "passed",
+        "duration": 0,
+        "suite": [
+          "test"
+        ],
+        "labels": {
+          "check": "doterr tests still pass"
+        }
+      },
+      {
+        "name": "TestErrMeta_Extraction",
+        "status": "passed",
+        "duration": 0,
+        "suite": [
+          "test"
+        ],
+        "labels": {
+          "check": "doterr tests still pass"
+        }
+      },
+      {
+        "name": "TestErrValue_TypeSafety",
+        "status": "passed",
+        "duration": 0,
+        "suite": [
+          "test"
+        ],
+        "labels": {
+          "check": "doterr tests still pass"
+        }
+      },
+      {
+        "name": "TestErrors_Extraction/single_sentinel",
+        "status": "passed",
+        "duration": 0,
+        "suite": [
+          "test"
+        ],
+        "labels": {
+          "check": "doterr tests still pass"
+        }
+      },
+      {
+        "name": "TestErrors_Extraction/multiple_sentinels",
+        "status": "passed",
+        "duration": 0,
+        "suite": [
+          "test"
+        ],
+        "labels": {
+          "check": "doterr tests still pass"
+        }
+      },
+      {
+        "name": "TestErrors_Extraction/with_metadata",
+        "status": "passed",
+        "duration": 0,
+        "suite": [
+          "test"
+        ],
+        "labels": {
+          "check": "doterr tests still pass"
+        }
+      },
+      {
+        "name": "TestErrors_Extraction/joined_error",
+        "status": "passed",
+        "duration": 0,
+        "suite": [
+          "test"
+        ],
+        "labels": {
+          "check": "doterr tests still pass"
+        }
+      },
+      {
+        "name": "TestErrors_Extraction/non-doterr_error",
+        "status": "passed",
+        "duration": 0,
+        "suite": [
+          "test"
+        ],
+        "labels": {
+          "check": "doterr tests still pass"
+        }
+      },
+      {
+        "name": "TestErrors_Extraction",
+        "status": "passed",
+        "duration": 0,
+        "suite": [
+          "test"
+        ],
+        "labels": {
+          "check": "doterr tests still pass"
+        }
+      },
+      {
+        "name": "TestFindErr_TypeAssertion",
+        "status": "passed",
+        "duration": 0,
+        "suite": [
+          "test"
+        ],
+        "labels": {
+          "check": "doterr tests still pass"
+        }
+      },
+      {
+        "name": "TestAppendErr/append_to_empty",
+        "status": "passed",
+        "duration": 0,
+        "suite": [
+          "test"
+        ],
+        "labels": {
+          "check": "doterr tests still pass"
+        }
+      },
+      {
+        "name": "TestAppendErr/append_to_existing",
+        "status": "passed",
+        "duration": 0,
+        "suite": [
+          "test"
+        ],
+        "labels": {
+          "check": "doterr tests still pass"
+        }
+      },
+      {
+        "name": "TestAppendErr/append_nil",
+        "status": "passed",
+        "duration": 0,
+        "suite": [
+          "test"
+        ],
+        "labels": {
+          "check": "doterr tests still pass"
+        }
+      },
+      {
+        "name": "TestAppendErr",
+        "status": "passed",
+        "duration": 0,
+        "suite": [
+          "test"
+        ],
+        "labels": {
+          "check": "doterr tests still pass"
+        }
+      },
+      {
+        "name": "TestWith_NoBase_WithCause",
+        "status": "passed",
+        "duration": 0,
+        "suite": [
+          "test"
+        ],
+        "labels": {
+          "check": "doterr tests still pass"
+        }
+      },
+      {
+        "name": "TestWith_BaseOnly_MiddleEmpty",
+        "status": "passed",
+        "duration": 0,
+        "suite": [
+          "test"
+        ],
+        "labels": {
+          "check": "doterr tests still pass"
+        }
+      },
+      {
+        "name": "TestWith_BaseAndCause_Middle",
+        "status": "passed",
+        "duration": 0,
+        "suite": [
+          "test"
+        ],
+        "labels": {
+          "check": "doterr tests still pass"
+        }
+      },
+      {
+        "name": "TestWith_NoBase_NoCause_NodeOnly",
+        "status": "passed",
+        "duration": 0,
+        "suite": [
+          "test"
+        ],
+        "labels": {
+          "check": "doterr tests still pass"
+        }
+      },
+      {
+        "name": "TestFind_FindsTypedError",
+        "status": "passed",
+        "duration": 0,
+        "suite": [
+          "test"
+        ],
+        "labels": {
+          "check": "doterr tests still pass"
+        }
+      },
+      {
+        "name": "TestFind_NoneFound",
+        "status": "passed",
+        "duration": 0,
+        "suite": [
+          "test"
+        ],
+        "labels": {
+          "check": "doterr tests still pass"
+        }
+      },
+      {
+        "name": "TestNewErr_Valid_OneSentinelOneKV",
+        "status": "passed",
+        "duration": 0,
+        "suite": [
+          "test"
+        ],
+        "labels": {
+          "check": "doterr tests still pass"
+        }
+      },
+      {
+        "name": "TestNewErr_Valid_TwoSentinelsMultipleKVs",
+        "status": "passed",
+        "duration": 0,
+        "suite": [
+          "test"
+        ],
+        "labels": {
+          "check": "doterr tests still pass"
+        }
+      },
+      {
+        "name": "TestNewErr_Valid_JustSentinels",
+        "status": "passed",
+        "duration": 0,
+        "suite": [
+          "test"
+        ],
+        "labels": {
+          "check": "doterr tests still pass"
+        }
+      },
+      {
+        "name": "TestNewErr_Invalid_NoSentinel",
+        "status": "passed",
+        "duration": 0,
+        "suite": [
+          "test"
+        ],
+        "labels": {
+          "check": "doterr tests still pass"
+        }
+      },
+      {
+        "name": "TestNewErr_Invalid_TrailingKeyWithoutValue",
+        "status": "passed",
+        "duration": 0,
+        "suite": [
+          "test"
+        ],
+        "labels": {
+          "check": "doterr tests still pass"
+        }
+      },
+      {
+        "name": "TestNewErr_Valid_ErrorAfterKVPairs_IsTrailingCause",
+        "status": "passed",
+        "duration": 0,
+        "suite": [
+          "test"
+        ],
+        "labels": {
+          "check": "doterr tests still pass"
+        }
+      },
+      {
+        "name": "TestNewErr_Invalid_NonStringNonErrorValue",
+        "status": "passed",
+        "duration": 0,
+        "suite": [
+          "test"
+        ],
+        "labels": {
+          "check": "doterr tests still pass"
+        }
+      },
+      {
+        "name": "TestNewErr_Invalid_EmptyParts",
+        "status": "passed",
+        "duration": 0,
+        "suite": [
+          "test"
+        ],
+        "labels": {
+          "check": "doterr tests still pass"
+        }
+      },
+      {
+        "name": "TestNewErr_Valid_WithTrailingCause",
+        "status": "passed",
+        "duration": 0,
+        "suite": [
+          "test"
+        ],
+        "labels": {
+          "check": "doterr tests still pass"
+        }
+      },
+      {
+        "name": "TestNewErr_Valid_ErrorAsValue",
+        "status": "passed",
+        "duration": 0,
+        "suite": [
+          "test"
+        ],
+        "labels": {
+          "check": "doterr tests still pass"
+        }
+      },
+      {
+        "name": "TestNewErr_Valid_MultipleSentinelsWithTrailingCause",
+        "status": "passed",
+        "duration": 0,
+        "suite": [
+          "test"
+        ],
+        "labels": {
+          "check": "doterr tests still pass"
+        }
+      },
+      {
+        "name": "TestNewErr_Valid_OnlySentinels_NoTrailingCause",
+        "status": "passed",
+        "duration": 0,
+        "suite": [
+          "test"
+        ],
+        "labels": {
+          "check": "doterr tests still pass"
+        }
+      },
+      {
+        "name": "TestNewErr_Valid_TrailingCauseWithNoMetadata",
+        "status": "passed",
+        "duration": 0,
+        "suite": [
+          "test"
+        ],
+        "labels": {
+          "check": "doterr tests still pass"
+        }
+      },
+      {
+        "name": "TestValidationErrors_UseSentinels/empty_args",
+        "status": "passed",
+        "duration": 0,
+        "suite": [
+          "test"
+        ],
+        "labels": {
+          "check": "doterr tests still pass"
+        }
+      },
+      {
+        "name": "TestValidationErrors_UseSentinels/no_sentinel",
+        "status": "passed",
+        "duration": 0,
+        "suite": [
+          "test"
+        ],
+        "labels": {
+          "check": "doterr tests still pass"
+        }
+      },
+      {
+        "name": "TestValidationErrors_UseSentinels",
+        "status": "passed",
+        "duration": 0,
+        "suite": [
+          "test"
+        ],
+        "labels": {
+          "check": "doterr tests still pass"
+        }
+      },
+      {
+        "name": "TestWithErr_DetectsCrossPackageErrors_BaseError",
+        "status": "passed",
+        "duration": 0,
+        "suite": [
+          "test"
+        ],
+        "labels": {
+          "check": "doterr tests still pass"
+        }
+      },
+      {
+        "name": "TestWithErr_DetectsCrossPackageErrors_CauseError",
+        "status": "passed",
+        "duration": 0,
+        "suite": [
+          "test"
+        ],
+        "labels": {
+          "check": "doterr tests still pass"
+        }
+      },
+      {
+        "name": "TestNewErr_PreservesSentinelForErrorsIs",
+        "status": "passed",
+        "duration": 0,
+        "suite": [
+          "test"
+        ],
+        "labels": {
+          "check": "doterr tests still pass"
+        }
+      },
+      {
+        "name": "TestFuzzCorpus/testdata/fuzz/FuzzNewErr",
+        "status": "passed",
+        "duration": 0,
+        "suite": [
+          "test"
+        ],
+        "labels": {
+          "check": "doterr tests still pass"
+        }
+      },
+      {
+        "name": "TestFuzzCorpus/testdata/fuzz/FuzzWithErr",
+        "status": "passed",
+        "duration": 0,
+        "suite": [
+          "test"
+        ],
+        "labels": {
+          "check": "doterr tests still pass"
+        }
+      },
+      {
+        "name": "TestFuzzCorpus/testdata/fuzz/FuzzCombineErrs",
+        "status": "passed",
+        "duration": 0,
+        "suite": [
+          "test"
+        ],
+        "labels": {
+          "check": "doterr tests still pass"
+        }
+      },
+      {
+        "name": "TestFuzzCorpus/testdata/fuzz/FuzzErrMeta",
+        "status": "passed",
+        "duration": 0,
+        "suite": [
+          "test"
+        ],
+        "labels": {
+          "check": "doterr tests still pass"
+        }
+      },
+      {
+        "name": "TestFuzzCorpus/testdata/fuzz/FuzzErrValue",
+        "status": "passed",
+        "duration": 0,
+        "suite": [
+          "test"
+        ],
+        "labels": {
+          "check": "doterr tests still pass"
+        }
+      },
+      {
+        "name": "TestFuzzCorpus",
+        "status": "passed",
+        "duration": 0,
+        "suite": [
+          "test"
+        ],
+        "labels": {
+          "check": "doterr tests still pass"
+        }
+      },
+      {
+        "name": "TestTypedKVConstructors/StringKV",
+        "status": "passed",
+        "duration": 0,
+        "suite": [
+          "test"
+        ],
+        "labels": {
+          "check": "doterr tests still pass"
+        }
+      },
+      {
+        "name": "TestTypedKVConstructors/IntKV",
+        "status": "passed",
+        "duration": 0,
+        "suite": [
+          "test"
+        ],
+        "labels": {
+          "check": "doterr tests still pass"
+        }
+      },
+      {
+        "name": "TestTypedKVConstructors/Int64KV",
+        "status": "passed",
+        "duration": 0,
+        "suite": [
+          "test"
+        ],
+        "labels": {
+          "check": "doterr tests still pass"
+        }
+      },
+      {
+        "name": "TestTypedKVConstructors/BoolKV",
+        "status": "passed",
+        "duration": 0,
+        "suite": [
+          "test"
+        ],
+        "labels": {
+          "check": "doterr tests still pass"
+        }
+      },
+      {
+        "name": "TestTypedKVConstructors/Float64KV",
+        "status": "passed",
+        "duration": 0,
+        "suite": [
+          "test"
+        ],
+        "labels": {
+          "check": "doterr tests still pass"
+        }
+      },
+      {
+        "name": "TestTypedKVConstructors/AnyKV",
+        "status": "passed",
+        "duration": 0,
+        "suite": [
+          "test"
+        ],
+        "labels": {
+          "check": "doterr tests still pass"
+        }
+      },
+      {
+        "name": "TestTypedKVConstructors/ErrorKV",
+        "status": "passed",
+        "duration": 0,
+        "suite": [
+          "test"
+        ],
+        "labels": {
+          "check": "doterr tests still pass"
+        }
+      },
+      {
+        "name": "TestTypedKVConstructors",
+        "status": "passed",
+        "duration": 0,
+        "suite": [
+          "test"
+        ],
+        "labels": {
+          "check": "doterr tests still pass"
+        }
+      },
+      {
+        "name": "TestTypedKVInNewErr",
+        "status": "passed",
+        "duration": 0,
+        "suite": [
+          "test"
+        ],
+        "labels": {
+          "check": "doterr tests still pass"
+        }
+      },
+      {
+        "name": "TestAppendKVWithKVValues",
+        "status": "passed",
+        "duration": 0,
+        "suite": [
+          "test"
+        ],
+        "labels": {
+          "check": "doterr tests still pass"
+        }
+      },
+      {
+        "name": "TestAppendKVWithStringPairs",
+        "status": "passed",
+        "duration": 0,
+        "suite": [
+          "test"
+        ],
+        "labels": {
+          "check": "doterr tests still pass"
+        }
+      },
+      {
+        "name": "TestAppendKVWithMixedInputs",
+        "status": "passed",
+        "duration": 0,
+        "suite": [
+          "test"
+        ],
+        "labels": {
+          "check": "doterr tests still pass"
+        }
+      },
+      {
+        "name": "TestAppendKVPanicOnTrailingKey",
+        "status": "passed",
+        "duration": 0,
+        "suite": [
+          "test"
+        ],
+        "labels": {
+          "check": "doterr tests still pass"
+        }
+      },
+      {
+        "name": "TestAppendKVPanicOnInvalidType",
+        "status": "passed",
+        "duration": 0,
+        "suite": [
+          "test"
+        ],
+        "labels": {
+          "check": "doterr tests still pass"
+        }
+      },
+      {
+        "name": "TestLazyEvaluationTiming",
+        "status": "passed",
+        "duration": 0,
+        "suite": [
+          "test"
+        ],
+        "labels": {
+          "check": "doterr tests still pass"
+        }
+      },
+      {
+        "name": "TestSliceKVInNewErr",
+        "status": "passed",
+        "duration": 0,
+        "suite": [
+          "test"
+        ],
+        "labels": {
+          "check": "doterr tests still pass"
+        }
+      },
+      {
+        "name": "TestSliceKVInWithErr",
+        "status": "passed",
+        "duration": 0,
+        "suite": [
+          "test"
+        ],
+        "labels": {
+          "check": "doterr tests still pass"
+        }
+      },
+      {
+        "name": "TestDirectFuncKVInNewErr",
+        "status": "passed",
+        "duration": 0,
+        "suite": [
+          "test"
+        ],
+        "labels": {
+          "check": "doterr tests still pass"
+        }
+      },
+      {
+        "name": "TestMixedOldAndNewStyles",
+        "status": "passed",
+        "duration": 0,
+        "suite": [
+          "test"
+        ],
+        "labels": {
+          "check": "doterr tests still pass"
+        }
+      },
+      {
+        "name": "TestParityCheckingWithSliceKV",
+        "status": "passed",
+        "duration": 0,
+        "suite": [
+          "test"
+        ],
+        "labels": {
+          "check": "doterr tests still pass"
+        }
+      },
+      {
+        "name": "TestParityCheckingWithFuncKV",
+        "status": "passed",
+        "duration": 0,
+        "suite": [
+          "test"
+        ],
+        "labels": {
+          "check": "doterr tests still pass"
+        }
+      },
+      {
+        "name": "TestRealWorldAccumulateMetadata",
+        "status": "passed",
+        "duration": 0,
+        "suite": [
+          "test"
+        ],
+        "labels": {
+          "check": "doterr tests still pass"
+        }
+      },
+      {
+        "name": "TestMsgErr_String",
+        "status": "passed",
+        "duration": 0,
+        "suite": [
+          "test"
+        ],
+        "labels": {
+          "check": "doterr tests still pass"
+        }
+      },
+      {
+        "name": "TestMsgErr_WrapError",
+        "status": "passed",
+        "duration": 0,
+        "suite": [
+          "test"
+        ],
+        "labels": {
+          "check": "doterr tests still pass"
+        }
+      },
+      {
+        "name": "TestMsgErr_InvalidType",
+        "status": "passed",
+        "duration": 0,
+        "suite": [
+          "test"
+        ],
+        "labels": {
+          "check": "doterr tests still pass"
+        }
+      },
+      {
+        "name": "TestMsgErr_ErrorChainPreservation",
+        "status": "passed",
+        "duration": 0,
+        "suite": [
+          "test"
+        ],
+        "labels": {
+          "check": "doterr tests still pass"
+        }
+      },
+      {
+        "name": "TestNewErr_WithMsgErr",
+        "status": "passed",
+        "duration": 0,
+        "suite": [
+          "test"
+        ],
+        "labels": {
+          "check": "doterr tests still pass"
+        }
+      },
+      {
+        "name": "TestWithErr_WithMsgErr",
+        "status": "passed",
+        "duration": 0,
+        "suite": [
+          "test"
+        ],
+        "labels": {
+          "check": "doterr tests still pass"
+        }
+      },
+      {
+        "name": "TestMsgErr_MixedWithSentinels",
+        "status": "passed",
+        "duration": 0,
+        "suite": [
+          "test"
+        ],
+        "labels": {
+          "check": "doterr tests still pass"
+        }
+      },
+      {
+        "name": "TestMsgErr_TypeDetection",
+        "status": "passed",
+        "duration": 0,
+        "suite": [
+          "test"
+        ],
+        "labels": {
+          "check": "doterr tests still pass"
+        }
+      },
+      {
+        "name": "TestMsgErr_WithMetadata",
+        "status": "passed",
+        "duration": 0,
+        "suite": [
+          "test"
+        ],
+        "labels": {
+          "check": "doterr tests still pass"
+        }
+      },
+      {
+        "name": "TestMsgErr_AsTrailingCause",
+        "status": "passed",
+        "duration": 0,
+        "suite": [
+          "test"
+        ],
+        "labels": {
+          "check": "doterr tests still pass"
+        }
+      },
+      {
+        "name": "TestMsgErr_RealWorldPattern",
+        "status": "passed",
+        "duration": 0,
+        "suite": [
+          "test"
+        ],
+        "labels": {
+          "check": "doterr tests still pass"
+        }
+      },
+      {
+        "name": "TestWithErr_StoresCauseInEntryErrors",
+        "status": "passed",
+        "duration": 0,
+        "suite": [
+          "test"
+        ],
+        "labels": {
+          "check": "doterr tests still pass"
+        }
+      },
+      {
+        "name": "TestWithErr_ChainedCauses",
+        "status": "passed",
+        "duration": 0,
+        "suite": [
+          "test"
+        ],
+        "labels": {
+          "check": "doterr tests still pass"
+        }
+      },
+      {
+        "name": "TestWithErr_FormattingControl",
+        "status": "passed",
+        "duration": 0,
+        "suite": [
+          "test"
+        ],
+        "labels": {
+          "check": "doterr tests still pass"
+        }
+      },
+      {
+        "name": "TestNewErr_StoresCauseInEntryErrors",
+        "status": "passed",
+        "duration": 0,
+        "suite": [
+          "test"
+        ],
+        "labels": {
+          "check": "doterr tests still pass"
+        }
+      },
+      {
+        "name": "TestWithErr_MetadataOnly",
+        "status": "passed",
+        "duration": 0,
+        "suite": [
+          "test"
+        ],
+        "labels": {
+          "check": "doterr tests still pass"
+        }
+      },
+      {
+        "name": "TestWithErr_DuplicateKeyValueDetection",
+        "status": "passed",
+        "duration": 0,
+        "suite": [
+          "test"
+        ],
+        "labels": {
+          "check": "doterr tests still pass"
+        }
+      },
+      {
+        "name": "FuzzNewErr/seed#0",
+        "status": "passed",
+        "duration": 0,
+        "suite": [
+          "test"
+        ],
+        "labels": {
+          "check": "doterr tests still pass"
+        }
+      },
+      {
+        "name": "FuzzNewErr/seed#1",
+        "status": "passed",
+        "duration": 0,
+        "suite": [
+          "test"
+        ],
+        "labels": {
+          "check": "doterr tests still pass"
+        }
+      },
+      {
+        "name": "FuzzNewErr/seed#2",
+        "status": "passed",
+        "duration": 0,
+        "suite": [
+          "test"
+        ],
+        "labels": {
+          "check": "doterr tests still pass"
+        }
+      },
+      {
+        "name": "FuzzNewErr/seed#3",
+        "status": "passed",
+        "duration": 0,
+        "suite": [
+          "test"
+        ],
+        "labels": {
+          "check": "doterr tests still pass"
+        }
+      },
+      {
+        "name": "FuzzNewErr/seed#4",
+        "status": "passed",
+        "duration": 0,
+        "suite": [
+          "test"
+        ],
+        "labels": {
+          "check": "doterr tests still pass"
+        }
+      },
+      {
+        "name": "FuzzNewErr/seed#5",
+        "status": "passed",
+        "duration": 0,
+        "suite": [
+          "test"
+        ],
+        "labels": {
+          "check": "doterr tests still pass"
+        }
+      },
+      {
+        "name": "FuzzNewErr/seed#6",
+        "status": "passed",
+        "duration": 0,
+        "suite": [
+          "test"
+        ],
+        "labels": {
+          "check": "doterr tests still pass"
+        }
+      },
+      {
+        "name": "FuzzNewErr/seed#7",
+        "status": "passed",
+        "duration": 0,
+        "suite": [
+          "test"
+        ],
+        "labels": {
+          "check": "doterr tests still pass"
+        }
+      },
+      {
+        "name": "FuzzNewErr/seed#8",
+        "status": "passed",
+        "duration": 0,
+        "suite": [
+          "test"
+        ],
+        "labels": {
+          "check": "doterr tests still pass"
+        }
+      },
+      {
+        "name": "FuzzNewErr/seed#9",
+        "status": "passed",
+        "duration": 0,
+        "suite": [
+          "test"
+        ],
+        "labels": {
+          "check": "doterr tests still pass"
+        }
+      },
+      {
+        "name": "FuzzNewErr/seed#10",
+        "status": "passed",
+        "duration": 0,
+        "suite": [
+          "test"
+        ],
+        "labels": {
+          "check": "doterr tests still pass"
+        }
+      },
+      {
+        "name": "FuzzNewErr/seed#11",
+        "status": "passed",
+        "duration": 0,
+        "suite": [
+          "test"
+        ],
+        "labels": {
+          "check": "doterr tests still pass"
+        }
+      },
+      {
+        "name": "FuzzNewErr/seed#12",
+        "status": "passed",
+        "duration": 0,
+        "suite": [
+          "test"
+        ],
+        "labels": {
+          "check": "doterr tests still pass"
+        }
+      },
+      {
+        "name": "FuzzNewErr/seed#13",
+        "status": "passed",
+        "duration": 0,
+        "suite": [
+          "test"
+        ],
+        "labels": {
+          "check": "doterr tests still pass"
+        }
+      },
+      {
+        "name": "FuzzNewErr/seed#14",
+        "status": "passed",
+        "duration": 0,
+        "suite": [
+          "test"
+        ],
+        "labels": {
+          "check": "doterr tests still pass"
+        }
+      },
+      {
+        "name": "FuzzNewErr/seed#15",
+        "status": "passed",
+        "duration": 0,
+        "suite": [
+          "test"
+        ],
+        "labels": {
+          "check": "doterr tests still pass"
+        }
+      },
+      {
+        "name": "FuzzNewErr/seed#16",
+        "status": "passed",
+        "duration": 0,
+        "suite": [
+          "test"
+        ],
+        "labels": {
+          "check": "doterr tests still pass"
+        }
+      },
+      {
+        "name": "FuzzNewErr/seed#17",
+        "status": "passed",
+        "duration": 0,
+        "suite": [
+          "test"
+        ],
+        "labels": {
+          "check": "doterr tests still pass"
+        }
+      },
+      {
+        "name": "FuzzNewErr/seed#18",
+        "status": "passed",
+        "duration": 0,
+        "suite": [
+          "test"
+        ],
+        "labels": {
+          "check": "doterr tests still pass"
+        }
+      },
+      {
+        "name": "FuzzNewErr/seed#19",
+        "status": "passed",
+        "duration": 0,
+        "suite": [
+          "test"
+        ],
+        "labels": {
+          "check": "doterr tests still pass"
+        }
+      },
+      {
+        "name": "FuzzNewErr/seed#20",
+        "status": "passed",
+        "duration": 0,
+        "suite": [
+          "test"
+        ],
+        "labels": {
+          "check": "doterr tests still pass"
+        }
+      },
+      {
+        "name": "FuzzNewErr/11d8fb742f5c5baa",
+        "status": "passed",
+        "duration": 0,
+        "suite": [
+          "test"
+        ],
+        "labels": {
+          "check": "doterr tests still pass"
+        }
+      },
+      {
+        "name": "FuzzNewErr/8ce91c8b069257be",
+        "status": "passed",
+        "duration": 0,
+        "suite": [
+          "test"
+        ],
+        "labels": {
+          "check": "doterr tests still pass"
+        }
+      },
+      {
+        "name": "FuzzNewErr",
+        "status": "passed",
+        "duration": 0,
+        "suite": [
+          "test"
+        ],
+        "labels": {
+          "check": "doterr tests still pass"
+        }
+      },
+      {
+        "name": "FuzzWithErr/seed#0",
+        "status": "passed",
+        "duration": 0,
+        "suite": [
+          "test"
+        ],
+        "labels": {
+          "check": "doterr tests still pass"
+        }
+      },
+      {
+        "name": "FuzzWithErr/seed#1",
+        "status": "passed",
+        "duration": 0,
+        "suite": [
+          "test"
+        ],
+        "labels": {
+          "check": "doterr tests still pass"
+        }
+      },
+      {
+        "name": "FuzzWithErr/seed#2",
+        "status": "passed",
+        "duration": 0,
+        "suite": [
+          "test"
+        ],
+        "labels": {
+          "check": "doterr tests still pass"
+        }
+      },
+      {
+        "name": "FuzzWithErr/seed#3",
+        "status": "passed",
+        "duration": 0,
+        "suite": [
+          "test"
+        ],
+        "labels": {
+          "check": "doterr tests still pass"
+        }
+      },
+      {
+        "name": "FuzzWithErr/seed#4",
+        "status": "passed",
+        "duration": 0,
+        "suite": [
+          "test"
+        ],
+        "labels": {
+          "check": "doterr tests still pass"
+        }
+      },
+      {
+        "name": "FuzzWithErr/seed#5",
+        "status": "passed",
+        "duration": 0,
+        "suite": [
+          "test"
+        ],
+        "labels": {
+          "check": "doterr tests still pass"
+        }
+      },
+      {
+        "name": "FuzzWithErr/seed#6",
+        "status": "passed",
+        "duration": 0,
+        "suite": [
+          "test"
+        ],
+        "labels": {
+          "check": "doterr tests still pass"
+        }
+      },
+      {
+        "name": "FuzzWithErr/seed#7",
+        "status": "passed",
+        "duration": 0,
+        "suite": [
+          "test"
+        ],
+        "labels": {
+          "check": "doterr tests still pass"
+        }
+      },
+      {
+        "name": "FuzzWithErr/seed#8",
+        "status": "passed",
+        "duration": 0,
+        "suite": [
+          "test"
+        ],
+        "labels": {
+          "check": "doterr tests still pass"
+        }
+      },
+      {
+        "name": "FuzzWithErr/ec1df3eb89594793",
+        "status": "passed",
+        "duration": 0,
+        "suite": [
+          "test"
+        ],
+        "labels": {
+          "check": "doterr tests still pass"
+        }
+      },
+      {
+        "name": "FuzzWithErr",
+        "status": "passed",
+        "duration": 0,
+        "suite": [
+          "test"
+        ],
+        "labels": {
+          "check": "doterr tests still pass"
+        }
+      },
+      {
+        "name": "FuzzCombineErrs/seed#0",
+        "status": "passed",
+        "duration": 0,
+        "suite": [
+          "test"
+        ],
+        "labels": {
+          "check": "doterr tests still pass"
+        }
+      },
+      {
+        "name": "FuzzCombineErrs/seed#1",
+        "status": "passed",
+        "duration": 0,
+        "suite": [
+          "test"
+        ],
+        "labels": {
+          "check": "doterr tests still pass"
+        }
+      },
+      {
+        "name": "FuzzCombineErrs/seed#2",
+        "status": "passed",
+        "duration": 0,
+        "suite": [
+          "test"
+        ],
+        "labels": {
+          "check": "doterr tests still pass"
+        }
+      },
+      {
+        "name": "FuzzCombineErrs/seed#3",
+        "status": "passed",
+        "duration": 0,
+        "suite": [
+          "test"
+        ],
+        "labels": {
+          "check": "doterr tests still pass"
+        }
+      },
+      {
+        "name": "FuzzCombineErrs/seed#4",
+        "status": "passed",
+        "duration": 0,
+        "suite": [
+          "test"
+        ],
+        "labels": {
+          "check": "doterr tests still pass"
+        }
+      },
+      {
+        "name": "FuzzCombineErrs/seed#5",
+        "status": "passed",
+        "duration": 0,
+        "suite": [
+          "test"
+        ],
+        "labels": {
+          "check": "doterr tests still pass"
+        }
+      },
+      {
+        "name": "FuzzCombineErrs/207d3ac7b9d7595d",
+        "status": "passed",
+        "duration": 0,
+        "suite": [
+          "test"
+        ],
+        "labels": {
+          "check": "doterr tests still pass"
+        }
+      },
+      {
+        "name": "FuzzCombineErrs/9ddde44542c020f3",
+        "status": "passed",
+        "duration": 0,
+        "suite": [
+          "test"
+        ],
+        "labels": {
+          "check": "doterr tests still pass"
+        }
+      },
+      {
+        "name": "FuzzCombineErrs",
+        "status": "passed",
+        "duration": 0,
+        "suite": [
+          "test"
+        ],
+        "labels": {
+          "check": "doterr tests still pass"
+        }
+      },
+      {
+        "name": "FuzzErrMeta/seed#0",
+        "status": "passed",
+        "duration": 0,
+        "suite": [
+          "test"
+        ],
+        "labels": {
+          "check": "doterr tests still pass"
+        }
+      },
+      {
+        "name": "FuzzErrMeta/seed#1",
+        "status": "passed",
+        "duration": 0,
+        "suite": [
+          "test"
+        ],
+        "labels": {
+          "check": "doterr tests still pass"
+        }
+      },
+      {
+        "name": "FuzzErrMeta/seed#2",
+        "status": "passed",
+        "duration": 0,
+        "suite": [
+          "test"
+        ],
+        "labels": {
+          "check": "doterr tests still pass"
+        }
+      },
+      {
+        "name": "FuzzErrMeta/seed#3",
+        "status": "passed",
+        "duration": 0,
+        "suite": [
+          "test"
+        ],
+        "labels": {
+          "check": "doterr tests still pass"
+        }
+      },
+      {
+        "name": "FuzzErrMeta/c03398bab6c98307",
+        "status": "passed",
+        "duration": 0,
+        "suite": [
+          "test"
+        ],
+        "labels": {
+          "check": "doterr tests still pass"
+        }
+      },
+      {
+        "name": "FuzzErrMeta/c452d7da346ae3a3",
+        "status": "passed",
+        "duration": 0,
+        "suite": [
+          "test"
+        ],
+        "labels": {
+          "check": "doterr tests still pass"
+        }
+      },
+      {
+        "name": "FuzzErrMeta",
+        "status": "passed",
+        "duration": 0,
+        "suite": [
+          "test"
+        ],
+        "labels": {
+          "check": "doterr tests still pass"
+        }
+      },
+      {
+        "name": "FuzzErrValue/seed#0",
+        "status": "passed",
+        "duration": 0,
+        "suite": [
+          "test"
+        ],
+        "labels": {
+          "check": "doterr tests still pass"
+        }
+      },
+      {
+        "name": "FuzzErrValue/seed#1",
+        "status": "passed",
+        "duration": 0,
+        "suite": [
+          "test"
+        ],
+        "labels": {
+          "check": "doterr tests still pass"
+        }
+      },
+      {
+        "name": "FuzzErrValue/seed#2",
+        "status": "passed",
+        "duration": 0,
+        "suite": [
+          "test"
+        ],
+        "labels": {
+          "check": "doterr tests still pass"
+        }
+      },
+      {
+        "name": "FuzzErrValue/seed#3",
+        "status": "passed",
+        "duration": 0,
+        "suite": [
+          "test"
+        ],
+        "labels": {
+          "check": "doterr tests still pass"
+        }
+      },
+      {
+        "name": "FuzzErrValue/seed#4",
+        "status": "passed",
+        "duration": 0,
+        "suite": [
+          "test"
+        ],
+        "labels": {
+          "check": "doterr tests still pass"
+        }
+      },
+      {
+        "name": "FuzzErrValue",
+        "status": "passed",
+        "duration": 0,
+        "suite": [
+          "test"
+        ],
+        "labels": {
+          "check": "doterr tests still pass"
+        }
+      },
+      {
+        "name": "the E-2730 case: a worktree root named e-2730 keeps package secrets",
+        "status": "passed",
+        "duration": 1120,
+        "labels": {
+          "check": "the E-2730 case: a worktree root named e-2730 keeps package secrets"
+        }
+      },
+      {
+        "name": "an unresolvable target is left unchanged and the CLI exits 4 (P5, P10)",
+        "status": "passed",
+        "duration": 723,
+        "labels": {
+          "check": "an unresolvable target is left unchanged and the CLI exits 4 (P5, P10)"
+        }
+      },
+      {
+        "name": "syncdoterr no longer uses the directory's base name",
+        "status": "passed",
+        "duration": 138,
+        "labels": {
+          "check": "syncdoterr no longer uses the directory's base name"
+        }
+      },
+      {
+        "name": "syncdoterr reads no .doterr.toml or .doterr.json",
+        "status": "passed",
+        "duration": 91,
+        "labels": {
+          "check": "syncdoterr reads no .doterr.toml or .doterr.json"
+        }
+      },
+      {
+        "name": "make test runs cmd/sync-doterr/test",
+        "status": "passed",
+        "duration": 67,
+        "labels": {
+          "check": "make test runs cmd/sync-doterr/test"
+        }
+      },
+      {
+        "name": "CI test and release jobs run cmd/sync-doterr/test",
+        "status": "passed",
+        "duration": 46,
+        "labels": {
+          "check": "CI test and release jobs run cmd/sync-doterr/test"
+        }
+      },
+      {
+        "name": "README describes package name resolution",
+        "status": "passed",
+        "duration": 63,
+        "labels": {
+          "check": "README describes package name resolution"
+        }
+      },
+      {
+        "name": "every go.mod says go 1.27.0",
+        "status": "passed",
+        "duration": 85,
+        "labels": {
+          "check": "every go.mod says go 1.27.0"
+        }
+      },
+      {
+        "name": "GOEXPERIMENT=jsonv2 is gone from the Makefile and infinite-fuzz.sh",
+        "status": "passed",
+        "duration": 13,
+        "labels": {
+          "check": "GOEXPERIMENT=jsonv2 is gone from the Makefile and infinite-fuzz.sh"
+        }
+      },
+      {
+        "name": "CI sets up Go 1.27",
+        "status": "passed",
+        "duration": 18,
+        "labels": {
+          "check": "CI sets up Go 1.27"
+        }
+      },
+      {
+        "name": "CI pins golangci-lint v2.15.0",
+        "status": "passed",
+        "duration": 18,
+        "labels": {
+          "check": "CI pins golangci-lint v2.15.0"
+        }
+      },
+      {
+        "name": "make lint reports 0 issues for the root module and cmd/sync-doterr",
+        "status": "passed",
+        "duration": 3719,
+        "labels": {
+          "check": "make lint reports 0 issues for the root module and cmd/sync-doterr"
+        }
+      },
+      {
+        "name": "every module builds and vets",
+        "status": "passed",
+        "duration": 1944,
+        "labels": {
+          "check": "every module builds and vets"
+        }
+      },
+      {
+        "name": "doterr.go and its copies are unchanged on this branch",
+        "status": "passed",
+        "duration": 19,
+        "labels": {
+          "check": "doterr.go and its copies are unchanged on this branch"
+        }
+      }
+    ]
+  }
+}
