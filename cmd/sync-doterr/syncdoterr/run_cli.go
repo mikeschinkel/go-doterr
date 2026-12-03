@@ -18,6 +18,7 @@ func RunCLI() {
 	var cwd dt.DirPath
 	var result *SyncResult
 	var prompter Prompter
+	var exitCode int
 
 	err = dt.EnsureUserHomeDir()
 	if err != nil {
@@ -72,6 +73,9 @@ func RunCLI() {
 	}
 
 	if result != nil {
+		if result.Unresolved > 0 {
+			exitCode = cliutil.ExitKnownRuntimeError
+		}
 		if result.Cancelled {
 			goto end
 		}
@@ -82,6 +86,9 @@ func RunCLI() {
 			writer.Printf(" (skipped files were already up-to-date unless warning provided)\n")
 		}
 		writer.Printf("\n")
+		if result.Unresolved > 0 {
+			writer.Printf("Not updated: %d (no package name could be determined; see warnings above)\n", result.Unresolved)
+		}
 	}
 
 end:
@@ -91,5 +98,8 @@ end:
 		}
 		writer.Errorf("Error: %v\n", err)
 		os.Exit(cliutil.ExitUnknownRuntimeError)
+	}
+	if exitCode != 0 {
+		os.Exit(exitCode)
 	}
 }

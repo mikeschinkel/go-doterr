@@ -1,0 +1,126 @@
+# This suite belongs to E-2736 and records what was true when E-2736
+# landed. Edit it only if you ARE E-2736.
+#
+# Every module is checked as CI sees it: against its go.mod's requires,
+# with no go.work.
+schema = 1
+task   = "E-2736"
+
+[env]
+GOWORK = "off"
+
+# ── Fail fast: the native tests ──
+
+[[check]]
+name   = "sync-doterr tests (P1–P12)"
+runner = "gotest"
+dir    = "cmd/sync-doterr/test"
+paths  = ["./..."]
+
+[[check]]
+name   = "doterr tests still pass"
+runner = "gotest"
+dir    = "test"
+paths  = ["./..."]
+
+# ── The built CLI, end to end ──
+
+[[check]]
+name   = "the E-2730 case: a worktree root named e-2730 keeps package secrets"
+sh     = '''
+set -e
+d="$(mktemp -d)"
+go -C cmd/sync-doterr build -o "$d/sync-doterr" .
+w="$d/t/go-secrets/.endless/worktrees/e-2730"
+mkdir -p "$w"
+printf 'module github.com/example/go-secrets\n' > "$w/go.mod"
+sed 's/^package doterr$/package secrets/' doterr.go > "$w/doterr.go"
+echo y | "$d/sync-doterr" "$d/t" >/dev/null 2>&1
+grep '^package ' "$w/doterr.go"
+'''
+equals = "package secrets"
+
+[[check]]
+name   = "an unresolvable target is left unchanged and the CLI exits 4 (P5, P10)"
+sh     = '''
+d="$(mktemp -d)"
+go -C cmd/sync-doterr build -o "$d/sync-doterr" . || exit 1
+mkdir -p "$d/t/e-1"
+echo '// none' > "$d/t/e-1/doterr.go"
+echo y | "$d/sync-doterr" "$d/t" >/dev/null 2>&1
+echo "exit=$? $(cat "$d/t/e-1/doterr.go")"
+'''
+equals = "exit=4 // none"
+
+# ── P7, P20: no directory-name fallback, no package-name file ──
+
+[[check]]
+name   = "syncdoterr no longer uses the directory's base name"
+sh     = "grep -n 'Dir().Base()' cmd/sync-doterr/syncdoterr/*.go || true"
+equals = ""
+
+[[check]]
+name   = "syncdoterr reads no .doterr.toml or .doterr.json"
+sh     = "grep -rn -E 'doterr\\.(toml|json)' cmd/sync-doterr/syncdoterr || true"
+equals = ""
+
+# ── P13: make test and CI run the new module ──
+
+[[check]]
+name     = "make test runs cmd/sync-doterr/test"
+sh       = "cat Makefile"
+contains = "cd cmd/sync-doterr/test && $(GO) test"
+
+[[check]]
+name   = "CI test and release jobs run cmd/sync-doterr/test"
+sh     = "grep -c 'working-directory: cmd/sync-doterr/test' .github/workflows/test.yml .github/workflows/release.yml"
+equals = ".github/workflows/test.yml:1\n.github/workflows/release.yml:1"
+
+# ── P14: README ──
+
+[[check]]
+name     = "README describes package name resolution"
+sh       = "cat cmd/sync-doterr/README.md"
+contains = "## Package name resolution"
+
+# ── P15–P18: baseline ──
+
+[[check]]
+name   = "every go.mod says go 1.27.0"
+sh     = "for f in $(git ls-files '*go.mod'); do grep -qx 'go 1.27.0' \"$f\" || echo \"$f\"; done"
+equals = ""
+
+[[check]]
+name   = "GOEXPERIMENT=jsonv2 is gone from the Makefile and infinite-fuzz.sh"
+sh     = "grep -n GOEXPERIMENT Makefile test/infinite-fuzz.sh || true"
+equals = ""
+
+[[check]]
+name   = "CI sets up Go 1.27"
+sh     = "grep -h 'GO_VERSION:' .github/workflows/test.yml .github/workflows/release.yml"
+equals = "  GO_VERSION: '1.27'\n  GO_VERSION: '1.27'"
+
+[[check]]
+name   = "CI pins golangci-lint v2.15.0"
+sh     = "grep -h 'version: ' .github/workflows/test.yml | grep -v go-version"
+equals = "          version: v2.15.0\n          version: v2.15.0"
+
+[[check]]
+name   = "make lint reports 0 issues for the root module and cmd/sync-doterr"
+sh     = "make lint 2>&1 | grep -c '^0 issues.'"
+equals = "2"
+
+[[check]]
+name = "every module builds and vets"
+sh   = '''
+for d in . test cmd/sync-doterr cmd/sync-doterr/test examples/basic_usage examples/combined_errors examples/layered_errors; do
+    (cd "$d" && go build -o /dev/null ./... && go vet ./...) || { echo "FAILED: $d"; exit 1; }
+done
+'''
+
+# ── P19: doterr.go and its copies are untouched ──
+
+[[check]]
+name   = "doterr.go and its copies are unchanged on this branch"
+sh     = "git diff --name-only \"$(git merge-base main HEAD)\" HEAD -- doterr.go test/doterr.go cmd/sync-doterr/syncdoterr/doterr.go"
+equals = ""

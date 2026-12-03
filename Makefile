@@ -24,9 +24,7 @@ help:
 	@echo "  make ci           - Run all CI checks (fmt, vet, lint, test-all)"
 	@echo "  make sync DIR=<path> [DRY_RUN=1] - Sync doterr.go to all subdirectories"
 
-# Go environment (requires jsonv2 experiment)
-GOEXPERIMENT ?= jsonv2
-GO := GOEXPERIMENT=$(GOEXPERIMENT) go
+GO := go
 
 ensure-valid: tidy test lint vet examples
 
@@ -36,6 +34,7 @@ test: test-unit
 test-unit:
 	@$(GO) test -v -race -coverprofile=test/coverage.txt -covermode=atomic ./... || exit 1
 	@cd test && $(GO) test -v -race ./... || exit 1
+	@cd cmd/sync-doterr/test && $(GO) test -v -race ./... || exit 1
 
 # Run fuzz corpus regression tests
 test-corpus:
@@ -47,6 +46,7 @@ test-all: test-unit test-corpus
 # Run linter
 lint:
 	$(GO) run $(LINTER) run ./... --timeout=5m
+	cd cmd/sync-doterr && $(GO) run $(LINTER) run ./... --timeout=5m
 
 # Format code
 fmt:
@@ -62,6 +62,9 @@ tidy:
 	@$(GO) mod tidy || exit 1
 	@echo "Running go mod tidy for test..."
 	@cd test && $(GO) mod tidy || exit 1
+	@echo "Running go mod tidy for cmd/sync-doterr..."
+	@cd cmd/sync-doterr && $(GO) mod tidy || exit 1
+	@cd cmd/sync-doterr/test && $(GO) mod tidy || exit 1
 
 # Build the package
 build:

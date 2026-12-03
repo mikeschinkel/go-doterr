@@ -2,6 +2,7 @@ package syncdoterr
 
 import (
 	"bytes"
+	"fmt"
 	"os"
 	"sort"
 
@@ -21,6 +22,10 @@ type SyncResult struct {
 	Skipped   int
 	Cancelled bool
 	Targets   int
+
+	// Unresolved counts targets left unchanged because no package name could
+	// be determined for them.
+	Unresolved int
 }
 
 func SyncDoterr(args *SyncArgs) (result *SyncResult, err error) {
@@ -28,6 +33,8 @@ func SyncDoterr(args *SyncArgs) (result *SyncResult, err error) {
 	var sourceExists bool
 	var rootExists bool
 	var targets []dt.Filepath
+	var resolved []resolvedTarget
+	var writable []resolvedTarget
 	var confirm bool
 	var kvs []ErrKV
 
@@ -88,13 +95,45 @@ func SyncDoterr(args *SyncArgs) (result *SyncResult, err error) {
 		goto end
 	}
 
-	args.Writer.Printf("\nSource file:\n  %s\n", toTilde(sourceFile))
-	args.Writer.Printf("\nTarget files (%d):\n", len(targets))
-	for _, target := range targets {
-		args.Writer.Printf("  %s\n", toTilde(target))
+	resolved, err = resolveTargets(targets)
+	if err != nil {
+		goto end
 	}
 
-	confirm, err = args.Prompter.Confirm("\nUpdate these files? (y/N): ")
+	args.Writer.Printf("\nSource file:\n  %s\n", toTilde(sourceFile))
+	args.Writer.Printf("\nTarget files (%d):\n", len(targets))
+	for _, rt := range resolved {
+		args.Writer.Printf("  %s  %s\n", toTilde(rt.Target), rt.describe())
+		if rt.Package.Source == pkgNameUnresolved {
+			result.Unresolved++
+			continue
+		}
+		writable = append(writable, rt)
+	}
+
+	for _, rt := range resolved {
+		switch rt.Package.Source {
+		case pkgNameGuessed:
+			warning(args.Writer, "Guessed 'package %s' for %s from import path %s.\n\t- If that is wrong, edit the package line in that file; sync keeps it from then on.",
+				rt.Package.Name,
+				toTilde(rt.Target),
+				rt.Package.ImportPath,
+			)
+		case pkgNameUnresolved:
+			warning(args.Writer, "Will not update %s:\n\t- REASON: %s.\n\t- FIX:    add a 'package <name>' line to that file, then sync again.",
+				toTilde(rt.Target),
+				rt.refusalReason(),
+			)
+		default:
+		}
+	}
+
+	if len(writable) == 0 {
+		args.Writer.Printf("\nNo target files can be updated.\n")
+		goto end
+	}
+
+	confirm, err = args.Prompter.Confirm(fmt.Sprintf("\nUpdate the %d file(s) not marked 'will skip'? (y/N): ", len(writable)))
 	if err != nil {
 		err = NewErr(ErrPrompt, err)
 		goto end
@@ -107,7 +146,7 @@ func SyncDoterr(args *SyncArgs) (result *SyncResult, err error) {
 
 	result.Updated, result.Skipped, err = updateTargets(&updateArgs{
 		SourceFile: sourceFile,
-		Targets:    targets,
+		Targets:    writable,
 		Writer:     args.Writer,
 	})
 	if err != nil {
@@ -181,33 +220,11 @@ func updateTargets(args *updateArgs) (updated, skipped int, err error) {
 		goto end
 	}
 
-	for _, target = range args.Targets {
+	for _, rt := range args.Targets {
 		var perm os.FileMode
 
-		pkgName, err = detectPackageName(target)
-		if err != nil {
-			//goland:noinspection GoDirectComparisonOfErrors
-			// These are known sentinel errors, they will not be wrapped
-			switch err {
-			case ErrOnlyDotErrFilesFound:
-				fallthrough
-			case ErrPackageNameNotFound:
-				pkgName = string(target.Dir().Base())
-				//goland:noinspection GoMaybeNil
-				warning(args.Writer, "Could not detect package name in %s:\n\t- REASON: %s.\n\t- USING:  '%s' instead.",
-					toTilde(target),
-					err.Error(),
-					pkgName,
-				)
-				err = nil
-			default:
-				err = NewErr(ErrPackageName,
-					"doterr_file", toTilde(target),
-					err,
-				)
-				goto end
-			}
-		}
+		target = rt.Target
+		pkgName = rt.Package.Name
 
 		transformed, err = replacePackageLine(sourceData, pkgName)
 		if err != nil {
@@ -234,7 +251,6 @@ func updateTargets(args *updateArgs) (updated, skipped int, err error) {
 		switch {
 		case err != nil:
 			warning(args.Writer, "Could not stat target %s", toTilde(target))
-			err = nil
 			perm = os.ModePerm
 		default:
 			perm = info.Mode().Perm()
@@ -260,6 +276,57 @@ end:
 
 type updateArgs struct {
 	SourceFile dt.Filepath
-	Targets    []dt.Filepath
+	Targets    []resolvedTarget
 	Writer     cliutil.Writer
+}
+
+// resolvedTarget pairs a target doterr.go with the package name resolved for
+// it, or the reason none was.
+type resolvedTarget struct {
+	Target  dt.Filepath
+	Package packageName
+}
+
+// resolveTargets resolves every target's package name. It fails only on an
+// I/O error; a target whose name cannot be determined is returned unresolved.
+func resolveTargets(targets []dt.Filepath) (resolved []resolvedTarget, err error) {
+	var pn packageName
+
+	resolved = make([]resolvedTarget, 0, len(targets))
+	for _, target := range targets {
+		pn, err = resolvePackageName(target)
+		if err != nil {
+			err = NewErr(ErrPackageName,
+				"doterr_file", toTilde(target),
+				err,
+			)
+			goto end
+		}
+		resolved = append(resolved, resolvedTarget{Target: target, Package: pn})
+	}
+
+end:
+	return resolved, err
+}
+
+// describe returns how the target list shows this target's package name.
+func (rt resolvedTarget) describe() (s string) {
+	switch rt.Package.Source {
+	case pkgNameGuessed:
+		s = fmt.Sprintf("(package %s, guessed from import path %s)", rt.Package.Name, rt.Package.ImportPath)
+	case pkgNameUnresolved:
+		s = fmt.Sprintf("(will skip: %s)", rt.refusalReason())
+	default:
+		s = fmt.Sprintf("(package %s)", rt.Package.Name)
+	}
+	return s
+}
+
+// refusalReason explains why no package name was resolved.
+func (rt resolvedTarget) refusalReason() (s string) {
+	s = "no package declared in it or in other .go files beside it, and " + rt.Package.Refusal.Error()
+	if rt.Package.ImportPath != "" {
+		s += fmt.Sprintf(" (import path %s)", rt.Package.ImportPath)
+	}
+	return s
 }
